@@ -150,9 +150,9 @@ msgstr ""
 
 #. placeholder {0}: numUnreadMessages.numUnread ?? 0
 #. placeholder {0}: numUnreadNotifications ?? 0
-#: src/view/shell/bottom-bar/BottomBar.tsx:251
-#: src/view/shell/bottom-bar/BottomBar.tsx:283
-#: src/view/shell/Drawer.tsx:557
+#: src/view/shell/bottom-bar/BottomBar.tsx:268
+#: src/view/shell/bottom-bar/BottomBar.tsx:300
+#: src/view/shell/Drawer.tsx:568
 msgid "{0, plural, one {# unread item} other {# unread items}}"
 msgstr ""
 
@@ -190,11 +190,12 @@ msgstr ""
 msgid "{0, plural, one {post} other {posts}}"
 msgstr ""
 
-#. Number of users (always at least 25) who have joined Bluesky using a specific starter pack
+#. Number of users (always at least 25) who have joined the app using a specific starter pack
 #. placeholder {0}: starterPack.joinedAllTimeCount || 0
-#: src/screens/StarterPack/StarterPackScreen.tsx:504
-msgid "{0, plural, other {# people have}} joined Bluesky via this starter pack!"
-msgstr ""
+#. placeholder {1}: brand.name
+#: src/screens/StarterPack/StarterPackScreen.tsx:506
+msgid "{0, plural, other {# people have}} joined {1} via this starter pack!"
+msgstr "{0, plural, other {# people have}} joined {1} via this starter pack!"
 
 #. placeholder {0}: starterPack.list.listItemCount - 4
 #: src/components/dialogs/StarterPackDialog.tsx:362
@@ -202,9 +203,14 @@ msgid "{0, plural, other {+# more}}"
 msgstr ""
 
 #. placeholder {0}: aaRegionConfig.minAccessAge
-#: src/screens/Signup/StepInfo/index.tsx:311
+#: src/screens/Signup/StepInfo/index.tsx:314
 msgid "{0, plural, other {You must be # years of age or older to create an account in your region.}}"
 msgstr ""
+
+#. placeholder {0}: brand.name
+#: src/view/shell/NavSignupCard.tsx:38
+msgid "{0} - Home"
+msgstr "{0} - Home"
 
 #. placeholder {0}: i18n.date(d, {timeStyle: ts})
 #. placeholder {1}: i18n.date(d, {dateStyle: 'medium'})
@@ -246,6 +252,11 @@ msgstr "{0} and {1} added to chat"
 msgid "{0} following"
 msgstr ""
 
+#. placeholder {0}: brand.name
+#: src/components/ProgressGuide/List.tsx:121
+msgid "{0} is better with friends!"
+msgstr "{0} is better with friends!"
+
 #. placeholder {0}: sanitizeHandle(profile.handle, '@')
 #: src/components/dms/MessageItem.tsx:704
 msgid "{0} is blocking you"
@@ -256,8 +267,13 @@ msgstr "{0} is blocking you"
 msgid "{0} is live"
 msgstr ""
 
+#. placeholder {0}: brand.name
+#: src/screens/Onboarding/StepFindContactsIntro/index.tsx:45
+msgid "{0} is more fun with friends"
+msgstr "{0} is more fun with friends"
+
 #. placeholder {0}: createFullHandle(draftValue, state.userDomain)
-#: src/screens/Signup/StepHandle/index.tsx:186
+#: src/screens/Signup/StepHandle/index.tsx:235
 msgid "{0} is not available"
 msgstr ""
 
@@ -277,7 +293,7 @@ msgid "{0} joined the group"
 msgstr "{0} joined the group"
 
 #. placeholder {0}: formatCount(i18n, JOINED_THIS_WEEK)
-#: src/screens/StarterPack/StarterPackLandingScreen.tsx:230
+#: src/screens/StarterPack/StarterPackLandingScreen.tsx:232
 msgid "{0} joined this week"
 msgstr ""
 
@@ -311,7 +327,7 @@ msgstr ""
 
 #. Accessibility hint for the bottom bar chat icon when the number of unread messages exceeds the cap, with the + symbol already included – for example, 99+ unread items
 #. placeholder {0}: numUnreadMessages.numUnread
-#: src/view/shell/bottom-bar/BottomBar.tsx:246
+#: src/view/shell/bottom-bar/BottomBar.tsx:263
 msgid "{0} unread items"
 msgstr "{0} unread items"
 
@@ -447,7 +463,7 @@ msgstr "{count, plural, one {# new join request} other {# new join requests}}"
 msgid "{count, plural, one {# request} other {# requests}}"
 msgstr "{count, plural, one {# request} other {# requests}}"
 
-#: src/view/shell/desktop/LeftNav.tsx:484
+#: src/view/shell/desktop/LeftNav.tsx:486
 msgid "{count, plural, one {# unread item} other {# unread items}}"
 msgstr ""
 
@@ -712,7 +728,7 @@ msgstr "{name}'s favorite feeds and people - join me!"
 msgid "{name}'s starter pack"
 msgstr "{name}'s starter pack"
 
-#: src/view/shell/bottom-bar/BottomBarWeb.tsx:334
+#: src/view/shell/bottom-bar/BottomBarWeb.tsx:348
 msgid "{notificationCount, plural, one {# unread item} other {# unread items}}"
 msgstr ""
 
@@ -720,13 +736,15 @@ msgstr ""
 msgid "{numMatches, plural, one {# contact found} other {# contacts found}}"
 msgstr ""
 
-#: src/components/NewskieDialog.tsx:115
-msgid "{profileName} joined Bluesky {timeAgoString} ago"
-msgstr ""
+#. placeholder {0}: brand.name
+#: src/components/NewskieDialog.tsx:117
+msgid "{profileName} joined {0} {timeAgoString} ago"
+msgstr "{profileName} joined {0} {timeAgoString} ago"
 
-#: src/components/NewskieDialog.tsx:112
-msgid "{profileName} joined Bluesky using a starter pack {timeAgoString} ago"
-msgstr ""
+#. placeholder {0}: brand.name
+#: src/components/NewskieDialog.tsx:114
+msgid "{profileName} joined {0} using a starter pack {timeAgoString} ago"
+msgstr "{profileName} joined {0} using a starter pack {timeAgoString} ago"
 
 #. The trending topic rank, i.e. "1. March Madness", "2. The Bachelor"
 #: src/screens/Search/modules/ExploreTrendingTopics.tsx:101
@@ -760,16 +778,16 @@ msgstr "{requestCount}+ requests"
 msgid "{type}h ago"
 msgstr ""
 
-#: src/components/verification/VerifierDialog.tsx:62
+#: src/components/verification/VerifierDialog.tsx:63
 msgid "{userName} is a trusted verifier"
 msgstr ""
 
-#: src/components/verification/VerificationsDialog.tsx:69
+#: src/components/verification/VerificationsDialog.tsx:70
 msgid "{userName} is verified"
 msgstr ""
 
 #. Possessive, meaning "the verifications of {userName}"
-#: src/components/verification/VerificationsDialog.tsx:71
+#: src/components/verification/VerificationsDialog.tsx:72
 msgid "{userName}'s verifications"
 msgstr ""
 
@@ -802,13 +820,13 @@ msgstr ""
 
 #. placeholder {0}: formatCount(i18n, profile?.followersCount ?? 0)
 #. placeholder {1}: profile?.followersCount || 0
-#: src/view/shell/Drawer.tsx:155
+#: src/view/shell/Drawer.tsx:157
 msgid "<0>{0}</0> {1, plural, one {follower} other {followers}}"
 msgstr ""
 
 #. placeholder {0}: formatCount(i18n, profile?.followsCount ?? 0)
 #. placeholder {1}: profile?.followsCount || 0
-#: src/view/shell/Drawer.tsx:166
+#: src/view/shell/Drawer.tsx:168
 msgid "<0>{0}</0> {1, plural, one {following} other {following}}"
 msgstr ""
 
@@ -863,7 +881,7 @@ msgstr ""
 msgid "<0>{displayName}</0><1/><2> added you</2>"
 msgstr "<0>{displayName}</0><1/><2> added you</2>"
 
-#: src/screens/Hashtag.tsx:226
+#: src/screens/Hashtag.tsx:227
 #: src/screens/Search/SearchResults.tsx:432
 msgid "<0>Sign in</0><1> or </1><2>create an account</2><3> </3><4>to search for news, sports, politics, and everything else happening on Bluesky.</4>"
 msgstr ""
@@ -903,9 +921,10 @@ msgstr ""
 msgid "7 days"
 msgstr ""
 
-#: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:17
-msgid "A collection of popular feeds you can find on Bluesky, including News, Booksky, Game Dev, Blacksky, and Fountain Pens"
-msgstr ""
+#. placeholder {0}: brand.name
+#: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:19
+msgid "A collection of popular feeds you can find on {0}, including News, Booksky, Game Dev, Blacksky, and Fountain Pens"
+msgstr "A collection of popular feeds you can find on {0}, including News, Booksky, Game Dev, Blacksky, and Fountain Pens"
 
 #. If last message does not contain text, fall back to "{user} reacted to {a message}"
 #: src/components/dms/getReactionInfo.ts:53
@@ -932,7 +951,7 @@ msgstr ""
 msgid "A new code has been sent"
 msgstr ""
 
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:94
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:95
 msgid "A new form of verification"
 msgstr ""
 
@@ -962,6 +981,10 @@ msgstr ""
 #: src/components/dms/dialogs/NewChatDialog.tsx:109
 msgid "A selected recipient is not followed by the sender."
 msgstr "A selected recipient is not followed by the sender."
+
+#: src/screens/Onboarding/StepProfile/index.tsx:280
+msgid "A visible profile helps conversations begin with trust."
+msgstr "A visible profile helps conversations begin with trust."
 
 #: src/Navigation.tsx:465
 #: src/screens/Settings/AboutSettings.tsx:78
@@ -1064,7 +1087,7 @@ msgstr ""
 msgid "Account options"
 msgstr ""
 
-#: src/components/dialogs/ServerInput.tsx:138
+#: src/components/dialogs/ServerInput.tsx:143
 msgid "Account provider"
 msgstr ""
 
@@ -1091,7 +1114,7 @@ msgctxt "toast"
 msgid "Account unmuted"
 msgstr ""
 
-#: src/components/verification/VerifierDialog.tsx:100
+#: src/components/verification/VerifierDialog.tsx:101
 msgid "Accounts with a scalloped blue check mark <0><1/></0> can verify others. These trusted verifiers are selected by Bluesky."
 msgstr ""
 
@@ -1159,8 +1182,8 @@ msgstr "Add an additional search filter"
 
 #: src/screens/Settings/Settings.tsx:575
 #: src/screens/Settings/Settings.tsx:578
-#: src/view/shell/desktop/LeftNav.tsx:276
-#: src/view/shell/desktop/LeftNav.tsx:279
+#: src/view/shell/desktop/LeftNav.tsx:278
+#: src/view/shell/desktop/LeftNav.tsx:281
 msgid "Add another account"
 msgstr ""
 
@@ -1293,6 +1316,10 @@ msgstr ""
 msgid "Add your birthdate"
 msgstr ""
 
+#: src/screens/Onboarding/StepProfile/index.tsx:277
+msgid "Add your profile picture"
+msgstr "Add your profile picture"
+
 #. placeholder {0}: createSanitizedDisplayName( profile.kind.addedBy, true, moderateProfile(profile.kind.addedBy, moderationOpts).ui('displayName'), )
 #: src/screens/Messages/ConversationSettings/Member.tsx:109
 msgid "Added by {0}"
@@ -1344,9 +1371,10 @@ msgstr ""
 msgid "Adult Content"
 msgstr ""
 
-#: src/screens/Moderation/index.tsx:412
-msgid "Adult content can only be enabled via the Web at <0>bsky.app</0>."
-msgstr ""
+#. placeholder {0}: brand.webHost
+#: src/screens/Moderation/index.tsx:415
+msgid "Adult content can only be enabled via the Web at <0>{0}</0>."
+msgstr "Adult content can only be enabled via the Web at <0>{0}</0>."
 
 #: src/components/moderation/LabelPreference.tsx:252
 msgid "Adult content is disabled."
@@ -1361,7 +1389,7 @@ msgstr ""
 msgid "Adult sexual abuse content"
 msgstr ""
 
-#: src/screens/Moderation/index.tsx:457
+#: src/screens/Moderation/index.tsx:460
 msgid "Advanced"
 msgstr ""
 
@@ -1407,7 +1435,7 @@ msgid "All {0}"
 msgstr "All {0}"
 
 #: src/screens/Onboarding/StepSuggestedStarterpacks/StarterPackCard.tsx:97
-#: src/screens/StarterPack/StarterPackScreen.tsx:400
+#: src/screens/StarterPack/StarterPackScreen.tsx:402
 msgid "All accounts have been followed!"
 msgstr ""
 
@@ -1499,7 +1527,7 @@ msgstr ""
 msgid "Already have a code?"
 msgstr ""
 
-#: src/components/WelcomeModal.tsx:192
+#: src/components/WelcomeModal.tsx:180
 msgid "Already have an account?"
 msgstr ""
 
@@ -1598,8 +1626,8 @@ msgstr ""
 
 #: src/screens/Onboarding/StepSuggestedStarterpacks/StarterPackCard.tsx:54
 #: src/screens/Onboarding/StepSuggestedStarterpacks/StarterPackCard.tsx:82
-#: src/screens/StarterPack/StarterPackScreen.tsx:359
-#: src/screens/StarterPack/StarterPackScreen.tsx:386
+#: src/screens/StarterPack/StarterPackScreen.tsx:361
+#: src/screens/StarterPack/StarterPackScreen.tsx:388
 msgid "An error occurred while trying to follow all"
 msgstr ""
 
@@ -1623,20 +1651,21 @@ msgstr ""
 msgid "An illustration depicting user avatars flowing from a contact book into the Bluesky app"
 msgstr ""
 
-#: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:35
-msgid "An illustration of several Bluesky posts alongside repost, like, and comment icons"
-msgstr ""
+#. placeholder {0}: brand.name
+#: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:37
+msgid "An illustration of several {0} posts alongside repost, like, and comment icons"
+msgstr "An illustration of several {0} posts alongside repost, like, and comment icons"
 
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:111
 msgid "An illustration of the Bluesky app with a paper airplane flying out of it, representing inviting friends"
 msgstr "An illustration of the Bluesky app with a paper airplane flying out of it, representing inviting friends"
 
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:86
-#: src/components/verification/VerifierDialog.tsx:88
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:87
+#: src/components/verification/VerifierDialog.tsx:89
 msgid "An illustration showing that Bluesky selects trusted verifiers, and trusted verifiers in turn verify individual user accounts."
 msgstr ""
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:198
+#: src/screens/Messages/components/InviteLinkDialog.tsx:199
 msgid "An invite link lets people join this group chat without being added directly. You control who can join the chat. You can disable the link at any time."
 msgstr "An invite link lets people join this group chat without being added directly. You control who can join the chat. You can disable the link at any time."
 
@@ -1665,7 +1694,7 @@ msgstr ""
 msgid "An issue occurred, please try again."
 msgstr ""
 
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:121
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:122
 msgid "An mockup of a iPhone showing the Bluesky app open to the profile of a verified user with a blue checkmark next to their display name."
 msgstr ""
 
@@ -1698,7 +1727,7 @@ msgstr ""
 msgid "Announcement"
 msgstr ""
 
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:39
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:40
 msgid "Announcing verification on Bluesky"
 msgstr ""
 
@@ -1719,13 +1748,13 @@ msgstr ""
 msgid "Anyone can join"
 msgstr "Anyone can join"
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:153
 #: src/screens/Messages/components/InviteLinkDialog.tsx:154
+#: src/screens/Messages/components/InviteLinkDialog.tsx:155
 msgid "Anyone can join instantly"
 msgstr "Anyone can join instantly"
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:158
 #: src/screens/Messages/components/InviteLinkDialog.tsx:159
+#: src/screens/Messages/components/InviteLinkDialog.tsx:160
 msgid "Anyone can request to join"
 msgstr "Anyone can request to join"
 
@@ -1735,7 +1764,7 @@ msgstr "Anyone can request to join"
 msgid "Anyone who follows me"
 msgstr ""
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:478
+#: src/screens/Messages/components/InviteLinkDialog.tsx:479
 msgid "Anyone who has it will no longer be able to join or request to join. You can always create a new one."
 msgstr "Anyone who has it will no longer be able to join or request to join. You can always create a new one."
 
@@ -1803,12 +1832,12 @@ msgctxt "toast"
 msgid "Appeal submitted"
 msgstr ""
 
-#: src/screens/Takendown.tsx:114
-#: src/screens/Takendown.tsx:140
+#: src/screens/Takendown.tsx:115
+#: src/screens/Takendown.tsx:141
 msgid "Appeal suspension"
 msgstr ""
 
-#: src/screens/Takendown.tsx:117
+#: src/screens/Takendown.tsx:118
 msgid "Appeal Suspension"
 msgstr ""
 
@@ -1877,7 +1906,7 @@ msgstr ""
 msgid "Are you sure you want to delete this message? The message will be deleted for you, but not for the other participants."
 msgstr "Are you sure you want to delete this message? The message will be deleted for you, but not for the other participants."
 
-#: src/screens/StarterPack/StarterPackScreen.tsx:684
+#: src/screens/StarterPack/StarterPackScreen.tsx:686
 msgid "Are you sure you want to delete this starter pack?"
 msgstr ""
 
@@ -1989,8 +2018,8 @@ msgstr ""
 #: src/screens/Login/SetNewPasswordForm.tsx:178
 #: src/screens/Messages/components/ChatDisabled.tsx:164
 #: src/screens/Messages/components/ChatDisabled.tsx:166
-#: src/screens/Messages/components/InviteLinkDialog.tsx:276
-#: src/screens/Messages/components/InviteLinkDialog.tsx:304
+#: src/screens/Messages/components/InviteLinkDialog.tsx:277
+#: src/screens/Messages/components/InviteLinkDialog.tsx:305
 #: src/screens/Messages/Inbox.tsx:233
 #: src/screens/Profile/Header/Shell.tsx:174
 #: src/screens/Settings/components/ChangePasswordDialog.tsx:273
@@ -2073,7 +2102,7 @@ msgstr ""
 msgid "Beta Feature"
 msgstr ""
 
-#: src/components/dialogs/BirthDateSettings.tsx:163
+#: src/components/dialogs/BirthDateSettings.tsx:164
 msgid "Birthdate"
 msgstr ""
 
@@ -2161,7 +2190,7 @@ msgstr "Block user and/or leave this conversation"
 msgid "Blocked"
 msgstr ""
 
-#: src/screens/Moderation/index.tsx:329
+#: src/screens/Moderation/index.tsx:332
 msgid "Blocked accounts"
 msgstr ""
 
@@ -2190,7 +2219,7 @@ msgstr ""
 msgid "Blocking will not prevent labels from being applied on your account, but it will stop this account from replying in your threads or interacting with you."
 msgstr ""
 
-#: src/view/com/auth/SplashScreen.web.tsx:174
+#: src/view/com/auth/SplashScreen.web.tsx:188
 msgid "Blog"
 msgstr ""
 
@@ -2198,11 +2227,6 @@ msgstr ""
 #: src/screens/Search/components/AdvancedSearchDialog/hooks.tsx:17
 msgid "bloomscrolling booksky"
 msgstr "bloomscrolling booksky"
-
-#: src/components/dialogs/ServerInput.tsx:144
-#: src/components/dialogs/ServerInput.tsx:146
-msgid "Bluesky"
-msgstr ""
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:657
 msgid "Bluesky cannot confirm the authenticity of the claimed date."
@@ -2217,20 +2241,12 @@ msgstr ""
 msgid "Bluesky helps friends find each other by creating an encoded digital fingerprint, called a \"hash\", and then looking for matching hashes."
 msgstr ""
 
-#: src/components/dialogs/ServerInput.tsx:214
+#: src/components/dialogs/ServerInput.tsx:217
 msgid "Bluesky is an open network where you can choose your hosting provider. If you're a developer, you can host your own server."
 msgstr ""
 
-#: src/components/dialogs/ServerInput.tsx:162
+#: src/components/dialogs/ServerInput.tsx:165
 msgid "Bluesky is an open network where you can choose your own provider. If you're new here, we recommend sticking with the default Bluesky Social option."
-msgstr ""
-
-#: src/components/ProgressGuide/List.tsx:117
-msgid "Bluesky is better with friends!"
-msgstr ""
-
-#: src/screens/Onboarding/StepFindContactsIntro/index.tsx:43
-msgid "Bluesky is more fun with friends"
 msgstr ""
 
 #: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:108
@@ -2245,7 +2261,7 @@ msgstr ""
 msgid "Bluesky needs camera access to scan QR codes from other profiles."
 msgstr "Bluesky needs camera access to scan QR codes from other profiles."
 
-#: src/screens/Takendown.tsx:213
+#: src/screens/Takendown.tsx:214
 msgid "Bluesky Social Terms of Service"
 msgstr ""
 
@@ -2261,7 +2277,7 @@ msgstr ""
 msgid "Bluesky will not show your profile and posts to logged-out users. Other apps may not honor this request. This does not make your account private."
 msgstr ""
 
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:136
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:137
 msgid "Bluesky will proactively verify notable and authentic accounts."
 msgstr ""
 
@@ -2341,7 +2357,7 @@ msgstr ""
 msgid "Browse topic {displayName}"
 msgstr ""
 
-#: src/view/com/auth/SplashScreen.web.tsx:169
+#: src/view/com/auth/SplashScreen.web.tsx:183
 msgid "Business"
 msgstr ""
 
@@ -2379,7 +2395,7 @@ msgstr ""
 msgid "By <0>{ownerDisplayName}</0>"
 msgstr "By <0>{ownerDisplayName}</0>"
 
-#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:182
+#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:183
 msgid "By clicking \"Continue\" you acknowledge that you understand and agree to these updates."
 msgstr ""
 
@@ -2387,15 +2403,15 @@ msgstr ""
 msgid "By continuing, you consent to this use. You may change your mind any time by visiting settings. <0>Learn more</0>"
 msgstr ""
 
-#: src/screens/Signup/StepInfo/Policies.tsx:76
+#: src/screens/Signup/StepInfo/Policies.tsx:87
 msgid "By creating an account you agree to the <0>Privacy Policy</0>."
 msgstr ""
 
-#: src/screens/Signup/StepInfo/Policies.tsx:43
+#: src/screens/Signup/StepInfo/Policies.tsx:54
 msgid "By creating an account you agree to the <0>Terms of Service</0> and <1>Privacy Policy</1>."
 msgstr ""
 
-#: src/screens/Signup/StepInfo/Policies.tsx:63
+#: src/screens/Signup/StepInfo/Policies.tsx:74
 msgid "By creating an account you agree to the <0>Terms of Service</0>."
 msgstr ""
 
@@ -2439,8 +2455,8 @@ msgstr "Camera access needed"
 #: src/features/liveNow/components/GoLiveDialog.tsx:260
 #: src/lib/media/picker.tsx:38
 #: src/screens/Deactivated.tsx:150
-#: src/screens/Messages/components/InviteLinkDialog.tsx:500
-#: src/screens/Messages/components/InviteLinkDialog.tsx:504
+#: src/screens/Messages/components/InviteLinkDialog.tsx:501
+#: src/screens/Messages/components/InviteLinkDialog.tsx:505
 #: src/screens/Messages/ConversationSettings/prompts.tsx:108
 #: src/screens/Messages/ConversationSettings/prompts.tsx:132
 #: src/screens/Messages/ConversationSettings/prompts.tsx:156
@@ -2456,13 +2472,13 @@ msgstr "Camera access needed"
 #: src/screens/Settings/components/ChangePasswordDialog.tsx:248
 #: src/screens/Settings/components/ChangePasswordDialog.tsx:254
 #: src/screens/Settings/Settings.tsx:300
-#: src/screens/Takendown.tsx:102
-#: src/screens/Takendown.tsx:105
+#: src/screens/Takendown.tsx:103
+#: src/screens/Takendown.tsx:106
 #: src/view/com/composer/Composer.tsx:1809
 #: src/view/com/composer/Composer.tsx:1819
 #: src/view/com/composer/photos/EditImageDialog.web.tsx:44
 #: src/view/com/composer/photos/EditImageDialog.web.tsx:53
-#: src/view/shell/desktop/LeftNav.tsx:228
+#: src/view/shell/desktop/LeftNav.tsx:230
 msgid "Cancel"
 msgstr ""
 
@@ -2478,7 +2494,7 @@ msgstr ""
 msgid "Cancel reply"
 msgstr "Cancel reply"
 
-#: src/screens/Search/Shell.tsx:565
+#: src/screens/Search/Shell.tsx:566
 msgid "Cancel search"
 msgstr ""
 
@@ -2569,8 +2585,8 @@ msgstr ""
 msgid "Changes app icon"
 msgstr ""
 
-#: src/components/forms/HostingProvider.tsx:50
-#: src/components/forms/HostingProvider.tsx:70
+#: src/components/forms/HostingProvider.tsx:69
+#: src/components/forms/HostingProvider.tsx:89
 msgid "Changes hosting provider"
 msgstr ""
 
@@ -2584,9 +2600,9 @@ msgstr ""
 
 #: src/lib/hooks/useNotificationHandler.ts:133
 #: src/Navigation.tsx:491
-#: src/view/shell/bottom-bar/BottomBar.tsx:242
-#: src/view/shell/desktop/LeftNav.tsx:698
-#: src/view/shell/Drawer.tsx:525
+#: src/view/shell/bottom-bar/BottomBar.tsx:259
+#: src/view/shell/desktop/LeftNav.tsx:701
+#: src/view/shell/Drawer.tsx:536
 msgid "Chat"
 msgstr ""
 
@@ -2739,7 +2755,7 @@ msgstr ""
 msgid "Choose this color as your avatar"
 msgstr ""
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:243
+#: src/screens/Messages/components/InviteLinkDialog.tsx:244
 msgid "Choose who can join this group chat and how."
 msgstr "Choose who can join this group chat and how."
 
@@ -2747,7 +2763,7 @@ msgstr "Choose who can join this group chat and how."
 msgid "Choose who to invite"
 msgstr ""
 
-#: src/components/dialogs/ServerInput.tsx:134
+#: src/components/dialogs/ServerInput.tsx:139
 msgid "Choose your account provider"
 msgstr ""
 
@@ -2755,12 +2771,8 @@ msgstr ""
 msgid "Choose your own timeline! Feeds built by the community help you find content you love."
 msgstr ""
 
-#: src/screens/Signup/StepInfo/index.tsx:268
+#: src/screens/Signup/StepInfo/index.tsx:271
 msgid "Choose your password"
-msgstr ""
-
-#: src/screens/Signup/index.tsx:193
-msgid "Choose your username"
 msgstr ""
 
 #: src/screens/Search/components/AdvancedSearchDialog/AutocompleteInput/index.native.tsx:73
@@ -2871,8 +2883,8 @@ msgstr ""
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:165
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:173
 #: src/components/dialogs/nuxs/DraftsAnnouncement.tsx:140
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:178
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:187
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:181
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:190
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:192
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:200
 #: src/components/dialogs/SearchablePeopleList.tsx:340
@@ -2890,20 +2902,20 @@ msgstr ""
 #: src/components/dms/InitiateChatFlow.tsx:565
 #: src/components/intents/GroupChatJoinDialog.tsx:246
 #: src/components/intents/GroupChatJoinDialog.tsx:281
-#: src/components/NewskieDialog.tsx:169
-#: src/components/NewskieDialog.tsx:175
+#: src/components/NewskieDialog.tsx:171
+#: src/components/NewskieDialog.tsx:177
 #: src/components/ProgressGuide/FollowDialog.tsx:462
 #: src/components/StarterPack/Wizard/WizardEditListDialog.tsx:122
 #: src/components/StarterPack/Wizard/WizardEditListDialog.tsx:128
-#: src/components/verification/VerificationsDialog.tsx:146
-#: src/components/verification/VerifierDialog.tsx:147
+#: src/components/verification/VerificationsDialog.tsx:147
+#: src/components/verification/VerifierDialog.tsx:150
 #: src/components/WhoCanReply.tsx:236
 #: src/components/WhoCanReply.tsx:243
 #: src/features/gifPicker/components/GifPickerErrorBoundary.tsx:45
 #: src/features/liveNow/components/EditLiveDialog.tsx:210
 #: src/features/liveNow/components/EditLiveDialog.tsx:216
-#: src/screens/Messages/components/InviteLinkDialog.tsx:524
-#: src/screens/Messages/components/InviteLinkDialog.tsx:529
+#: src/screens/Messages/components/InviteLinkDialog.tsx:525
+#: src/screens/Messages/components/InviteLinkDialog.tsx:530
 #: src/screens/Settings/components/ChangePasswordDialog.tsx:288
 #: src/screens/Settings/components/ChangePasswordDialog.tsx:293
 #: src/view/com/feeds/MissingFeed.tsx:211
@@ -2932,8 +2944,8 @@ msgstr "Close banner"
 #: src/components/dialogs/LanguageSelectDialog.tsx:354
 #: src/components/dialogs/NotificationSettingsDialog.tsx:102
 #: src/components/moderation/BlockDialog.tsx:199
-#: src/components/verification/VerificationsDialog.tsx:138
-#: src/components/verification/VerifierDialog.tsx:140
+#: src/components/verification/VerificationsDialog.tsx:139
+#: src/components/verification/VerifierDialog.tsx:143
 #: src/features/gifPicker/components/GifPickerErrorBoundary.tsx:36
 msgid "Close dialog"
 msgstr ""
@@ -2974,7 +2986,7 @@ msgstr "Close the incoming requests banner"
 msgid "Close this dialog"
 msgstr ""
 
-#: src/components/WelcomeModal.tsx:217
+#: src/components/WelcomeModal.tsx:202
 msgid "Close welcome modal"
 msgstr ""
 
@@ -3015,13 +3027,13 @@ msgstr ""
 msgid "Comics"
 msgstr ""
 
-#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:46
+#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:47
 #: src/Navigation.tsx:346
-#: src/view/screens/CommunityGuidelines.tsx:28
+#: src/view/screens/CommunityGuidelines.tsx:29
 msgid "Community Guidelines"
 msgstr ""
 
-#: src/screens/Onboarding/StepFinished/index.tsx:329
+#: src/screens/Onboarding/StepFinished/index.tsx:326
 msgid "Complete onboarding and start using your account"
 msgstr ""
 
@@ -3031,7 +3043,7 @@ msgstr ""
 
 #: src/lib/hotkeys/index.tsx:66
 #: src/view/com/feeds/ComposerPrompt.tsx:147
-#: src/view/shell/desktop/LeftNav.tsx:587
+#: src/view/shell/desktop/LeftNav.tsx:589
 msgid "Compose new post"
 msgstr ""
 
@@ -3103,7 +3115,7 @@ msgstr ""
 msgid "Contact support"
 msgstr ""
 
-#: src/screens/Onboarding/StepFindContactsIntro/index.tsx:65
+#: src/screens/Onboarding/StepFindContactsIntro/index.tsx:67
 #: src/screens/Settings/FindContactsSettings.tsx:164
 msgid "Contact sync is not available on this device, as the app is unable to access your contacts."
 msgstr ""
@@ -3137,7 +3149,7 @@ msgstr ""
 msgid "Content Blocked"
 msgstr ""
 
-#: src/screens/Moderation/index.tsx:362
+#: src/screens/Moderation/index.tsx:365
 msgid "Content filters"
 msgstr ""
 
@@ -3173,10 +3185,10 @@ msgstr ""
 msgid "Context menu backdrop, click to close the menu."
 msgstr ""
 
-#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:163
-#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:171
+#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:164
+#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:172
 #: src/screens/Onboarding/StepInterests/index.tsx:93
-#: src/screens/Onboarding/StepProfile/index.tsx:304
+#: src/screens/Onboarding/StepProfile/index.tsx:322
 #: src/screens/Onboarding/StepSuggestedAccounts/index.tsx:305
 #: src/screens/Onboarding/StepSuggestedStarterpacks/index.tsx:117
 msgid "Continue"
@@ -3201,7 +3213,6 @@ msgid "Continue to group name"
 msgstr "Continue to group name"
 
 #: src/screens/Onboarding/StepInterests/index.tsx:90
-#: src/screens/Onboarding/StepProfile/index.tsx:301
 #: src/screens/Onboarding/StepSuggestedAccounts/index.tsx:302
 #: src/screens/Onboarding/StepSuggestedStarterpacks/index.tsx:114
 #: src/screens/Signup/BackNextButtons.tsx:61
@@ -3238,7 +3249,7 @@ msgstr "Conversation not found."
 msgid "Copied build version to clipboard"
 msgstr ""
 
-#: src/screens/Search/Shell.tsx:498
+#: src/screens/Search/Shell.tsx:499
 msgid "Copied link to clipboard"
 msgstr "Copied link to clipboard"
 
@@ -3306,7 +3317,7 @@ msgstr "Copy invite link"
 
 #: src/components/dms/ChatInvite/Root.tsx:91
 #: src/components/StarterPack/ShareDialog.tsx:115
-#: src/screens/StarterPack/StarterPackScreen.tsx:644
+#: src/screens/StarterPack/StarterPackScreen.tsx:646
 msgid "Copy link"
 msgstr ""
 
@@ -3331,7 +3342,7 @@ msgstr ""
 msgid "Copy link to profile"
 msgstr ""
 
-#: src/screens/StarterPack/StarterPackScreen.tsx:637
+#: src/screens/StarterPack/StarterPackScreen.tsx:639
 msgid "Copy link to starter pack"
 msgstr ""
 
@@ -3358,10 +3369,10 @@ msgstr ""
 msgid "Copy TXT record value"
 msgstr ""
 
-#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:41
-#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:108
+#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:42
+#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:109
 #: src/Navigation.tsx:351
-#: src/view/screens/CopyrightPolicy.tsx:25
+#: src/view/screens/CopyrightPolicy.tsx:26
 msgid "Copyright Policy"
 msgstr ""
 
@@ -3490,7 +3501,7 @@ msgstr ""
 msgid "Create a list"
 msgstr ""
 
-#: src/screens/StarterPack/StarterPackScreen.tsx:620
+#: src/screens/StarterPack/StarterPackScreen.tsx:622
 msgid "Create a list from this starter pack"
 msgstr ""
 
@@ -3513,34 +3524,32 @@ msgstr ""
 msgid "Create a starter pack for me"
 msgstr ""
 
-#: src/components/WelcomeModal.tsx:158
-#: src/components/WelcomeModal.tsx:166
 #: src/screens/Messages/JoinRequest.tsx:310
 #: src/screens/Signup/index.tsx:136
-#: src/view/com/auth/SplashScreen.tsx:107
-#: src/view/com/auth/SplashScreen.web.tsx:116
-#: src/view/shell/bottom-bar/BottomBar.tsx:351
-#: src/view/shell/bottom-bar/BottomBar.tsx:355
-#: src/view/shell/bottom-bar/BottomBarWeb.tsx:240
-#: src/view/shell/bottom-bar/BottomBarWeb.tsx:245
-#: src/view/shell/NavSignupCard.tsx:48
-#: src/view/shell/NavSignupCard.tsx:53
+#: src/view/com/auth/SplashScreen.tsx:115
+#: src/view/com/auth/SplashScreen.web.tsx:126
+#: src/view/shell/bottom-bar/BottomBar.tsx:379
+#: src/view/shell/bottom-bar/BottomBar.tsx:383
+#: src/view/shell/bottom-bar/BottomBarWeb.tsx:254
+#: src/view/shell/bottom-bar/BottomBarWeb.tsx:259
+#: src/view/shell/NavSignupCard.tsx:56
+#: src/view/shell/NavSignupCard.tsx:61
 msgid "Create account"
 msgstr ""
 
-#: src/components/dialogs/Signin.tsx:87
-#: src/components/dialogs/Signin.tsx:89
-#: src/screens/Hashtag.tsx:235
+#: src/components/dialogs/Signin.tsx:90
+#: src/components/dialogs/Signin.tsx:92
+#: src/screens/Hashtag.tsx:236
 #: src/screens/Search/SearchResults.tsx:438
 msgid "Create an account"
 msgstr ""
 
-#: src/screens/StarterPack/StarterPackLandingScreen.tsx:310
-#: src/screens/StarterPack/StarterPackLandingScreen.tsx:317
+#: src/screens/StarterPack/StarterPackLandingScreen.tsx:312
+#: src/screens/StarterPack/StarterPackLandingScreen.tsx:319
 msgid "Create an account without using this starter pack"
 msgstr ""
 
-#: src/screens/Onboarding/StepProfile/index.tsx:317
+#: src/screens/Onboarding/StepProfile/index.tsx:337
 msgid "Create an avatar instead"
 msgstr ""
 
@@ -3557,7 +3566,7 @@ msgstr "Create group chat"
 msgid "Create list"
 msgstr ""
 
-#: src/screens/StarterPack/StarterPackScreen.tsx:626
+#: src/screens/StarterPack/StarterPackScreen.tsx:628
 msgid "Create list from members"
 msgstr ""
 
@@ -3571,8 +3580,8 @@ msgid "Create moderation list"
 msgstr ""
 
 #: src/screens/Messages/JoinRequest.tsx:304
-#: src/view/com/auth/SplashScreen.tsx:100
-#: src/view/com/auth/SplashScreen.web.tsx:108
+#: src/view/com/auth/SplashScreen.tsx:108
+#: src/view/com/auth/SplashScreen.web.tsx:118
 msgid "Create new account"
 msgstr ""
 
@@ -3599,7 +3608,7 @@ msgstr ""
 #. placeholder {0}: i18n.date(appPassword.createdAt, { year: 'numeric', month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', })
 #. placeholder {0}: i18n.date(createdAt, { dateStyle: 'long', timeStyle: 'short', })
 #. placeholder {0}: i18n.date(createdAt, { month: 'long', day: 'numeric', year: 'numeric', })
-#: src/screens/Messages/components/InviteLinkDialog.tsx:355
+#: src/screens/Messages/components/InviteLinkDialog.tsx:356
 #: src/screens/Messages/ConversationSettings/index.tsx:509
 #: src/screens/Settings/AppPasswords.tsx:174
 msgid "Created {0}"
@@ -3617,8 +3626,8 @@ msgstr ""
 msgid "Current chat"
 msgstr "Current chat"
 
-#: src/components/dialogs/ServerInput.tsx:152
-#: src/components/dialogs/ServerInput.tsx:154
+#: src/components/dialogs/ServerInput.tsx:155
+#: src/components/dialogs/ServerInput.tsx:157
 msgid "Custom"
 msgstr ""
 
@@ -3626,9 +3635,10 @@ msgstr ""
 msgid "Customization options"
 msgstr ""
 
-#: src/screens/Onboarding/Layout.tsx:60
-msgid "Customizes your Bluesky experience"
-msgstr ""
+#. placeholder {0}: brand.name
+#: src/screens/Onboarding/Layout.tsx:62
+msgid "Customizes your {0} experience"
+msgstr "Customizes your {0} experience"
 
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:200
 msgid "Dangerous challenges or activities"
@@ -3654,7 +3664,7 @@ msgstr ""
 msgid "Dark theme"
 msgstr ""
 
-#: src/screens/Signup/StepInfo/index.tsx:296
+#: src/screens/Signup/StepInfo/index.tsx:299
 msgid "Date of birth"
 msgstr ""
 
@@ -3696,9 +3706,9 @@ msgstr ""
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:812
 #: src/screens/ProfileList/components/MoreOptionsMenu.tsx:275
 #: src/screens/Settings/AppPasswords.tsx:213
-#: src/screens/StarterPack/StarterPackScreen.tsx:615
-#: src/screens/StarterPack/StarterPackScreen.tsx:715
-#: src/screens/StarterPack/StarterPackScreen.tsx:794
+#: src/screens/StarterPack/StarterPackScreen.tsx:617
+#: src/screens/StarterPack/StarterPackScreen.tsx:717
+#: src/screens/StarterPack/StarterPackScreen.tsx:796
 msgid "Delete"
 msgstr ""
 
@@ -3768,12 +3778,12 @@ msgstr ""
 msgid "Delete post"
 msgstr ""
 
-#: src/screens/StarterPack/StarterPackScreen.tsx:609
-#: src/screens/StarterPack/StarterPackScreen.tsx:785
+#: src/screens/StarterPack/StarterPackScreen.tsx:611
+#: src/screens/StarterPack/StarterPackScreen.tsx:787
 msgid "Delete starter pack"
 msgstr ""
 
-#: src/screens/StarterPack/StarterPackScreen.tsx:681
+#: src/screens/StarterPack/StarterPackScreen.tsx:683
 msgid "Delete starter pack?"
 msgstr ""
 
@@ -3862,8 +3872,8 @@ msgstr "Dialog: Set advanced search options"
 msgid "Dim"
 msgstr ""
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:385
-#: src/screens/Messages/components/InviteLinkDialog.tsx:390
+#: src/screens/Messages/components/InviteLinkDialog.tsx:386
+#: src/screens/Messages/components/InviteLinkDialog.tsx:391
 msgid "Disable"
 msgstr "Disable"
 
@@ -3889,8 +3899,8 @@ msgstr ""
 msgid "Disable haptic feedback"
 msgstr ""
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:488
-#: src/screens/Messages/components/InviteLinkDialog.tsx:494
+#: src/screens/Messages/components/InviteLinkDialog.tsx:489
+#: src/screens/Messages/components/InviteLinkDialog.tsx:495
 msgid "Disable link"
 msgstr "Disable link"
 
@@ -3902,14 +3912,14 @@ msgstr ""
 msgid "Disable replies entirely"
 msgstr ""
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:475
+#: src/screens/Messages/components/InviteLinkDialog.tsx:476
 msgid "Disable this invite link?"
 msgstr "Disable this invite link?"
 
 #: src/lib/moderation/useLabelBehaviorDescription.ts:35
 #: src/lib/moderation/useLabelBehaviorDescription.ts:45
 #: src/lib/moderation/useLabelBehaviorDescription.ts:71
-#: src/screens/Moderation/index.tsx:402
+#: src/screens/Moderation/index.tsx:405
 msgid "Disabled"
 msgstr ""
 
@@ -3977,7 +3987,7 @@ msgstr ""
 msgid "Dismiss error"
 msgstr ""
 
-#: src/components/ProgressGuide/List.tsx:82
+#: src/components/ProgressGuide/List.tsx:86
 msgid "Dismiss getting started guide"
 msgstr ""
 
@@ -4012,7 +4022,7 @@ msgstr ""
 msgid "Display name"
 msgstr ""
 
-#: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:23
+#: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:25
 msgid "Ditch the trolls and clickbait. Find real people and conversations that matter to you."
 msgstr ""
 
@@ -4058,14 +4068,14 @@ msgstr ""
 #: src/components/contacts/components/InviteInfo.tsx:79
 #: src/components/contacts/screens/ViewMatches.tsx:395
 #: src/components/contacts/screens/ViewMatches.tsx:412
-#: src/components/dialogs/BirthDateSettings.tsx:193
-#: src/components/dialogs/BirthDateSettings.tsx:200
+#: src/components/dialogs/BirthDateSettings.tsx:192
+#: src/components/dialogs/BirthDateSettings.tsx:199
 #: src/components/dialogs/EmailDialog/screens/Verify.tsx:195
 #: src/components/dialogs/EmailDialog/screens/Verify.tsx:200
 #: src/components/dialogs/LanguageSelectDialog.tsx:327
 #: src/components/dialogs/NotificationSettingsDialog.tsx:106
-#: src/components/dialogs/ServerInput.tsx:237
-#: src/components/dialogs/ServerInput.tsx:239
+#: src/components/dialogs/ServerInput.tsx:240
+#: src/components/dialogs/ServerInput.tsx:242
 #: src/components/dms/AfterReportConversationDialog.tsx:164
 #: src/components/dms/AfterReportDialog.tsx:145
 #: src/components/forms/DateField/index.tsx:128
@@ -4073,8 +4083,8 @@ msgstr ""
 #: src/features/inviteFriends/InviteFriendsDialogInner.tsx:147
 #: src/features/inviteFriends/InviteFriendsDialogInner.tsx:153
 #: src/lib/media/picker.tsx:37
-#: src/screens/Onboarding/StepProfile/index.tsx:354
-#: src/screens/Onboarding/StepProfile/index.tsx:357
+#: src/screens/Onboarding/StepProfile/index.tsx:374
+#: src/screens/Onboarding/StepProfile/index.tsx:377
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:214
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:221
 #: src/view/com/composer/labels/LabelsBtn.tsx:219
@@ -4100,9 +4110,10 @@ msgstr ""
 msgid "Download"
 msgstr "Download"
 
-#: src/screens/StarterPack/StarterPackLandingScreen.tsx:329
-msgid "Download Bluesky"
-msgstr ""
+#. placeholder {0}: brand.name
+#: src/screens/StarterPack/StarterPackLandingScreen.tsx:331
+msgid "Download {0}"
+msgstr "Download {0}"
 
 #: src/screens/Settings/components/ExportCarDialog.tsx:149
 msgid "Download chat data"
@@ -4196,7 +4207,7 @@ msgstr ""
 
 #: src/screens/Messages/components/EditTextButton.tsx:52
 #: src/screens/Settings/AccountSettings.tsx:150
-#: src/screens/StarterPack/StarterPackScreen.tsx:604
+#: src/screens/StarterPack/StarterPackScreen.tsx:606
 #: src/screens/StarterPack/Wizard/index.tsx:331
 #: src/screens/StarterPack/Wizard/index.tsx:336
 msgid "Edit"
@@ -4247,7 +4258,7 @@ msgctxt "button"
 msgid "Edit invite link"
 msgstr "Edit invite link"
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:369
+#: src/screens/Messages/components/InviteLinkDialog.tsx:370
 msgid "Edit link settings"
 msgstr "Edit link settings"
 
@@ -4295,7 +4306,7 @@ msgstr ""
 msgid "Edit Profile"
 msgstr ""
 
-#: src/screens/StarterPack/StarterPackScreen.tsx:596
+#: src/screens/StarterPack/StarterPackScreen.tsx:598
 msgid "Edit starter pack"
 msgstr ""
 
@@ -4325,7 +4336,7 @@ msgid "Either the creator of this list has blocked you or you have blocked the c
 msgstr ""
 
 #: src/screens/Settings/AccountSettings.tsx:71
-#: src/screens/Signup/StepInfo/index.tsx:220
+#: src/screens/Signup/StepInfo/index.tsx:223
 msgid "Email"
 msgstr ""
 
@@ -4392,7 +4403,7 @@ msgstr ""
 msgid "Enable {0} only"
 msgstr ""
 
-#: src/screens/Moderation/index.tsx:389
+#: src/screens/Moderation/index.tsx:392
 msgid "Enable adult content"
 msgstr ""
 
@@ -4440,7 +4451,7 @@ msgstr ""
 msgid "Enable trending videos in your Discover feed"
 msgstr ""
 
-#: src/screens/Moderation/index.tsx:400
+#: src/screens/Moderation/index.tsx:403
 msgid "Enabled"
 msgstr ""
 
@@ -4491,12 +4502,12 @@ msgstr ""
 msgid "Enter the username or email address you used when you created your account"
 msgstr ""
 
-#: src/components/dialogs/BirthDateSettings.tsx:164
+#: src/components/dialogs/BirthDateSettings.tsx:165
 msgid "Enter your birthdate"
 msgstr ""
 
 #: src/screens/Login/ForgotPasswordForm.tsx:101
-#: src/screens/Signup/StepInfo/index.tsx:240
+#: src/screens/Signup/StepInfo/index.tsx:243
 msgid "Enter your email address"
 msgstr ""
 
@@ -4664,15 +4675,8 @@ msgid "Explicit sexual images."
 msgstr ""
 
 #: src/Navigation.tsx:751
-#: src/screens/Search/Shell.tsx:535
-#: src/view/shell/desktop/LeftNav.tsx:677
-#: src/view/shell/Drawer.tsx:473
+#: src/screens/Search/Shell.tsx:536
 msgid "Explore"
-msgstr ""
-
-#: src/components/WelcomeModal.tsx:171
-#: src/components/WelcomeModal.tsx:180
-msgid "Explore the app"
 msgstr ""
 
 #: src/screens/Messages/Settings.tsx:329
@@ -4747,7 +4751,7 @@ msgstr ""
 
 #: src/components/Lightbox/Lightbox.web.tsx:302
 #: src/features/inviteFriends/InviteFriendsDialogInner.tsx:130
-#: src/screens/Search/Shell.tsx:499
+#: src/screens/Search/Shell.tsx:500
 msgid "Failed to copy link"
 msgstr "Failed to copy link"
 
@@ -4760,7 +4764,7 @@ msgstr ""
 msgid "Failed to create conversation"
 msgstr ""
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:106
+#: src/screens/Messages/components/InviteLinkDialog.tsx:107
 msgid "Failed to create invite link"
 msgstr "Failed to create invite link"
 
@@ -4783,11 +4787,11 @@ msgstr ""
 msgid "Failed to delete post, please try again"
 msgstr ""
 
-#: src/screens/StarterPack/StarterPackScreen.tsx:754
+#: src/screens/StarterPack/StarterPackScreen.tsx:756
 msgid "Failed to delete starter pack"
 msgstr ""
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:132
+#: src/screens/Messages/components/InviteLinkDialog.tsx:133
 msgid "Failed to disable invite link"
 msgstr "Failed to disable invite link"
 
@@ -4800,11 +4804,11 @@ msgstr ""
 msgid "Failed to edit group chat name"
 msgstr "Failed to edit group chat name"
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:119
+#: src/screens/Messages/components/InviteLinkDialog.tsx:120
 msgid "Failed to edit invite link"
 msgstr "Failed to edit invite link"
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:142
+#: src/screens/Messages/components/InviteLinkDialog.tsx:143
 msgid "Failed to enable invite link"
 msgstr "Failed to enable invite link"
 
@@ -4889,12 +4893,12 @@ msgid "Failed to lock group chat"
 msgstr "Failed to lock group chat"
 
 #: src/screens/Messages/ChatList.tsx:634
-#: src/view/shell/bottom-bar/BottomBar.tsx:447
+#: src/view/shell/bottom-bar/BottomBar.tsx:475
 msgid "Failed to mark all chats as read"
 msgstr "Failed to mark all chats as read"
 
 #: src/screens/Messages/Inbox.tsx:304
-#: src/view/shell/bottom-bar/BottomBar.tsx:456
+#: src/view/shell/bottom-bar/BottomBar.tsx:484
 msgid "Failed to mark all requests as read"
 msgstr ""
 
@@ -5086,7 +5090,7 @@ msgstr ""
 
 #: src/view/shell/desktop/RightNav.tsx:109
 #: src/view/shell/desktop/RightNav.tsx:110
-#: src/view/shell/Drawer.tsx:427
+#: src/view/shell/Drawer.tsx:434
 msgid "Feedback"
 msgstr ""
 
@@ -5100,11 +5104,9 @@ msgstr ""
 #: src/screens/SavedFeeds.tsx:112
 #: src/screens/SavedFeeds.tsx:303
 #: src/screens/Search/SearchResults.tsx:105
-#: src/screens/StarterPack/StarterPackScreen.tsx:196
+#: src/screens/StarterPack/StarterPackScreen.tsx:197
 #: src/view/screens/Feeds.tsx:504
 #: src/view/screens/Profile.tsx:239
-#: src/view/shell/desktop/LeftNav.tsx:712
-#: src/view/shell/Drawer.tsx:589
 msgid "Feeds"
 msgstr ""
 
@@ -5174,7 +5176,7 @@ msgstr ""
 msgid "Filter who you receive notifications from"
 msgstr ""
 
-#: src/screens/Onboarding/StepFinished/index.tsx:335
+#: src/screens/Onboarding/StepFinished/index.tsx:332
 msgid "Finalizing"
 msgstr ""
 
@@ -5228,20 +5230,25 @@ msgstr ""
 msgid "Find people you know"
 msgstr "Find people you know"
 
-#: src/screens/Search/Shell.tsx:742
-msgid "Find posts, users, and feeds on Bluesky"
-msgstr ""
+#. placeholder {0}: brand.name
+#: src/screens/Search/Shell.tsx:744
+msgid "Find posts, users, and feeds on {0}"
+msgstr "Find posts, users, and feeds on {0}"
 
 #: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:98
 msgid "Find your friends"
 msgstr ""
 
-#: src/screens/Onboarding/StepFindContactsIntro/index.tsx:46
+#. placeholder {0}: brand.name
+#: src/screens/Onboarding/StepFindContactsIntro/index.tsx:48
+msgid "Find your friends on {0} by verifying your phone number and matching with your contacts. We protect your information and you control what happens next. <0>Learn more</0>"
+msgstr "Find your friends on {0} by verifying your phone number and matching with your contacts. We protect your information and you control what happens next. <0>Learn more</0>"
+
 #: src/screens/Settings/FindContactsSettings.tsx:133
 msgid "Find your friends on Bluesky by verifying your phone number and matching with your contacts. We protect your information and you control what happens next. <0>Learn more</0>"
 msgstr ""
 
-#: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:21
+#: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:23
 msgid "Find your people"
 msgstr ""
 
@@ -5252,6 +5259,10 @@ msgstr ""
 #: src/screens/StarterPack/Wizard/index.tsx:206
 msgid "Finish"
 msgstr ""
+
+#: src/screens/Onboarding/StepProfile/index.tsx:318
+msgid "Finish and start using your account"
+msgstr "Finish and start using your account"
 
 #: src/screens/Settings/AppIconSettings/useAppIconSets.ts:149
 msgctxt "Name of app icon variant"
@@ -5307,11 +5318,11 @@ msgstr ""
 msgid "Follow 10 accounts"
 msgstr ""
 
-#: src/components/ProgressGuide/List.tsx:75
+#: src/components/ProgressGuide/List.tsx:79
 msgid "Follow 10 people to get started"
 msgstr ""
 
-#: src/components/ProgressGuide/List.tsx:116
+#: src/components/ProgressGuide/List.tsx:120
 msgid "Follow 7 accounts"
 msgstr ""
 
@@ -5327,8 +5338,8 @@ msgstr ""
 #: src/screens/Onboarding/StepSuggestedStarterpacks/StarterPackCard.tsx:169
 #: src/screens/Settings/FindContactsSettings.tsx:465
 #: src/screens/Settings/FindContactsSettings.tsx:475
-#: src/screens/StarterPack/StarterPackScreen.tsx:452
-#: src/screens/StarterPack/StarterPackScreen.tsx:460
+#: src/screens/StarterPack/StarterPackScreen.tsx:454
+#: src/screens/StarterPack/StarterPackScreen.tsx:462
 msgid "Follow all"
 msgstr ""
 
@@ -5482,7 +5493,7 @@ msgstr ""
 msgid "Forever"
 msgstr ""
 
-#: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:30
+#: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:32
 msgid "Forget the noise"
 msgstr ""
 
@@ -5504,7 +5515,7 @@ msgstr ""
 msgid "Four message bubbles representing a group chat. First message: \"Did you hear the news? Bluesky has group chats now!\" Second message: \"omg, no way\" Third message: \"Wow, 50 people in one chat!\" Fourth message: \"You can send invite links too!\""
 msgstr "Four message bubbles representing a group chat. First message: \"Did you hear the news? Bluesky has group chats now!\" Second message: \"omg, no way\" Third message: \"Wow, 50 people in one chat!\" Fourth message: \"You can send invite links too!\""
 
-#: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:12
+#: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:14
 msgid "Free your feed"
 msgstr ""
 
@@ -5513,11 +5524,11 @@ msgstr ""
 msgid "From"
 msgstr ""
 
-#: src/screens/Hashtag.tsx:125
+#: src/screens/Hashtag.tsx:126
 msgid "From {sanitizedAuthor}"
 msgstr "From {sanitizedAuthor}"
 
-#: src/screens/Hashtag.tsx:126
+#: src/screens/Hashtag.tsx:127
 msgid "From @{sanitizedAuthor}"
 msgstr ""
 
@@ -5531,21 +5542,25 @@ msgstr ""
 msgid "From these people"
 msgstr "From these people"
 
+#: src/screens/Signup/StepHandle/index.tsx:163
+msgid "Full Name"
+msgstr "Full Name"
+
 #: src/components/StarterPack/ProfileStarterPacks.tsx:337
 msgid "Generate a starter pack"
 msgstr ""
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:239
-#: src/screens/Messages/components/InviteLinkDialog.tsx:277
-#: src/screens/Messages/components/InviteLinkDialog.tsx:305
+#: src/screens/Messages/components/InviteLinkDialog.tsx:240
+#: src/screens/Messages/components/InviteLinkDialog.tsx:278
+#: src/screens/Messages/components/InviteLinkDialog.tsx:306
 msgid "Generate invite link"
 msgstr "Generate invite link"
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:446
+#: src/screens/Messages/components/InviteLinkDialog.tsx:447
 msgid "Generate new invite link"
 msgstr "Generate new invite link"
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:451
+#: src/screens/Messages/components/InviteLinkDialog.tsx:452
 msgid "Generate new link"
 msgstr "Generate new link"
 
@@ -5567,7 +5582,7 @@ msgstr ""
 msgid "Germ DM reconnected"
 msgstr ""
 
-#: src/view/shell/Drawer.tsx:431
+#: src/view/shell/Drawer.tsx:438
 msgid "Get help"
 msgstr ""
 
@@ -5641,8 +5656,8 @@ msgstr ""
 
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:71
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:81
-#: src/screens/Messages/components/InviteLinkDialog.tsx:219
-#: src/screens/Messages/components/InviteLinkDialog.tsx:226
+#: src/screens/Messages/components/InviteLinkDialog.tsx:220
+#: src/screens/Messages/components/InviteLinkDialog.tsx:227
 msgid "Get started"
 msgstr ""
 
@@ -5653,10 +5668,6 @@ msgstr ""
 
 #: src/view/com/composer/Composer.tsx:2690
 msgid "GIF uploaded"
-msgstr ""
-
-#: src/screens/Onboarding/StepProfile/index.tsx:259
-msgid "Give your profile a face"
 msgstr ""
 
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:142
@@ -5687,12 +5698,12 @@ msgstr ""
 #: src/screens/List/ListHiddenScreen.tsx:228
 #: src/screens/Profile/ErrorState.tsx:63
 #: src/screens/Profile/ErrorState.tsx:67
-#: src/screens/StarterPack/StarterPackScreen.tsx:807
+#: src/screens/StarterPack/StarterPackScreen.tsx:809
 msgid "Go Back"
 msgstr ""
 
-#: src/screens/Onboarding/Layout.tsx:97
-#: src/screens/Onboarding/Layout.tsx:198
+#: src/screens/Onboarding/Layout.tsx:99
+#: src/screens/Onboarding/Layout.tsx:200
 #: src/screens/Signup/BackNextButtons.tsx:36
 msgid "Go back to previous step"
 msgstr ""
@@ -5732,7 +5743,7 @@ msgstr ""
 #: src/components/ageAssurance/AgeAssuranceAdmonition.tsx:93
 #: src/components/ageAssurance/AgeRestrictedScreen.tsx:73
 #: src/components/ageAssurance/AgeRestrictedScreen.tsx:82
-#: src/screens/Moderation/index.tsx:237
+#: src/screens/Moderation/index.tsx:240
 msgid "Go to account settings"
 msgstr ""
 
@@ -5752,8 +5763,8 @@ msgstr ""
 #: src/components/dms/ConvoMenu.tsx:262
 #: src/screens/Messages/components/MessagesListInfoPanel.tsx:98
 #: src/screens/Messages/ConversationSettings/MemberMenu.tsx:194
-#: src/view/shell/desktop/LeftNav.tsx:336
-#: src/view/shell/desktop/LeftNav.tsx:342
+#: src/view/shell/desktop/LeftNav.tsx:338
+#: src/view/shell/desktop/LeftNav.tsx:344
 msgid "Go to profile"
 msgstr ""
 
@@ -5806,7 +5817,7 @@ msgstr ""
 msgid "Group chat"
 msgstr "Group chat"
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:556
+#: src/screens/Messages/components/InviteLinkDialog.tsx:557
 msgid "Group chat invite link dialog"
 msgstr "Group chat invite link dialog"
 
@@ -5850,7 +5861,7 @@ msgid "Group chats are only available to users 18 and over."
 msgstr "Group chats are only available to users 18 and over."
 
 #. placeholder {0}: convo.details.memberLimit
-#: src/screens/Messages/components/InviteLinkDialog.tsx:205
+#: src/screens/Messages/components/InviteLinkDialog.tsx:206
 msgid "Group chats can only have a maximum of {0, plural, other {# people}}."
 msgstr "Group chats can only have a maximum of {0, plural, other {# people}}."
 
@@ -5939,7 +5950,7 @@ msgstr ""
 msgid "Have a code? <0>Click here.</0>"
 msgstr ""
 
-#: src/screens/Signup/StepInfo/index.tsx:320
+#: src/screens/Signup/StepInfo/index.tsx:323
 msgid "Have we got your location wrong? <0>Tap here to update your location with GPS.</0>"
 msgstr "Have we got your location wrong? <0>Tap here to update your location with GPS.</0>"
 
@@ -5955,20 +5966,16 @@ msgstr ""
 #: src/screens/Settings/Settings.tsx:251
 #: src/view/shell/desktop/RightNav.tsx:130
 #: src/view/shell/desktop/RightNav.tsx:133
-#: src/view/shell/Drawer.tsx:440
+#: src/view/shell/Drawer.tsx:447
 msgid "Help"
-msgstr ""
-
-#: src/screens/Onboarding/StepProfile/index.tsx:262
-msgid "Help people know you're not a bot by uploading a picture or creating an avatar."
 msgstr ""
 
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:187
 msgid "Here is your app password!"
 msgstr ""
 
-#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:74
-#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:120
+#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:75
+#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:121
 msgid "Hey there 👋"
 msgstr ""
 
@@ -6090,7 +6097,7 @@ msgstr ""
 msgid "Hides the invite friends promo banner"
 msgstr "Hides the invite friends promo banner"
 
-#: src/components/dialogs/BirthDateSettings.tsx:76
+#: src/components/dialogs/BirthDateSettings.tsx:77
 msgid "Hmm, it looks like you're signed in with an <0>App Password</0>. To set your birthdate, you'll need to sign in with your main account password, or ask whomever controls this account to do so."
 msgstr ""
 
@@ -6114,7 +6121,7 @@ msgstr ""
 msgid "Hmm, we're having trouble finding this feed. It may have been deleted."
 msgstr ""
 
-#: src/screens/Moderation/index.tsx:61
+#: src/screens/Moderation/index.tsx:63
 msgid "Hmmmm, it seems we're having trouble loading this data. See below for more details. If this issue persists, please contact us."
 msgstr ""
 
@@ -6128,9 +6135,9 @@ msgstr ""
 
 #: src/Navigation.tsx:746
 #: src/Navigation.tsx:767
-#: src/view/shell/bottom-bar/BottomBar.tsx:196
-#: src/view/shell/desktop/LeftNav.tsx:667
-#: src/view/shell/Drawer.tsx:499
+#: src/view/shell/bottom-bar/BottomBar.tsx:213
+#: src/view/shell/desktop/LeftNav.tsx:669
+#: src/view/shell/Drawer.tsx:510
 msgid "Home"
 msgstr ""
 
@@ -6199,7 +6206,7 @@ msgstr ""
 msgid "If you are 18 years of age or older and want to try again, click the button below and use a different verification method if one is available in your region. If you have questions or concerns, <0>our support team can help.</0>"
 msgstr ""
 
-#: src/screens/Signup/StepInfo/index.tsx:337
+#: src/screens/Signup/StepInfo/index.tsx:340
 msgid "If you are not yet an adult according to the laws of your country, your parent or legal guardian must read these Terms on your behalf."
 msgstr ""
 
@@ -6239,7 +6246,7 @@ msgstr ""
 msgid "If you want to restrict who can receive notifications for your account's activity, you can change this in <0>Settings → Privacy and Security</0>."
 msgstr ""
 
-#: src/components/dialogs/ServerInput.tsx:210
+#: src/components/dialogs/ServerInput.tsx:213
 msgid "If you're a developer, you can host your own server."
 msgstr ""
 
@@ -6316,8 +6323,8 @@ msgstr ""
 msgid "Impersonation"
 msgstr ""
 
-#: src/screens/Onboarding/StepFindContactsIntro/index.tsx:76
-#: src/screens/Onboarding/StepFindContactsIntro/index.tsx:81
+#: src/screens/Onboarding/StepFindContactsIntro/index.tsx:78
+#: src/screens/Onboarding/StepFindContactsIntro/index.tsx:83
 #: src/screens/Settings/FindContactsSettings.tsx:153
 #: src/screens/Settings/FindContactsSettings.tsx:158
 msgid "Import contacts"
@@ -6437,7 +6444,7 @@ msgstr ""
 msgid "Interaction limited"
 msgstr ""
 
-#: src/screens/Moderation/index.tsx:269
+#: src/screens/Moderation/index.tsx:272
 msgid "Interaction settings"
 msgstr ""
 
@@ -6505,16 +6512,16 @@ msgstr ""
 msgid "Invite {name} to join Bluesky"
 msgstr ""
 
-#: src/screens/Signup/StepInfo/index.tsx:190
+#: src/screens/Signup/StepInfo/index.tsx:193
 msgid "Invite code"
 msgstr ""
 
-#: src/screens/Signup/state.ts:347
+#: src/screens/Signup/state.ts:365
 msgid "Invite code not accepted. Check that you input it correctly and try again."
 msgstr ""
 
 #: src/screens/Profile/Header/ProfileHeaderStandard.tsx:352
-#: src/view/shell/Drawer.tsx:121
+#: src/view/shell/Drawer.tsx:123
 msgid "Invite friends"
 msgstr "Invite friends"
 
@@ -6527,10 +6534,10 @@ msgstr ""
 msgid "Invite friends <0/>"
 msgstr ""
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:193
-#: src/screens/Messages/components/InviteLinkDialog.tsx:329
-#: src/screens/Messages/components/InviteLinkDialog.tsx:335
-#: src/screens/Messages/components/InviteLinkDialog.tsx:514
+#: src/screens/Messages/components/InviteLinkDialog.tsx:194
+#: src/screens/Messages/components/InviteLinkDialog.tsx:330
+#: src/screens/Messages/components/InviteLinkDialog.tsx:336
+#: src/screens/Messages/components/InviteLinkDialog.tsx:515
 #: src/screens/Messages/components/MessagesListGroupInfoPanel.tsx:149
 #: src/screens/Messages/ConversationSettings/index.tsx:557
 msgid "Invite link"
@@ -6551,7 +6558,7 @@ msgid "Invite link created"
 msgstr "Invite link created"
 
 #: src/components/dms/getSystemMessageInfo.ts:138
-#: src/screens/Messages/components/InviteLinkDialog.tsx:329
+#: src/screens/Messages/components/InviteLinkDialog.tsx:330
 msgid "Invite link disabled"
 msgstr "Invite link disabled"
 
@@ -6592,7 +6599,7 @@ msgstr "Is your location not accurate? <0>Tap here to update your location with 
 msgid "It looks like some of your contacts have not tried to find you here yet. You can personally invite them by customizing a draft message we will provide."
 msgstr ""
 
-#: src/screens/Signup/StepInfo/index.tsx:370
+#: src/screens/Signup/StepInfo/index.tsx:373
 msgid "It's correct"
 msgstr ""
 
@@ -6611,7 +6618,7 @@ msgid "Job ID: {0}"
 msgstr ""
 
 #. Link to a page with job openings at Bluesky
-#: src/view/com/auth/SplashScreen.web.tsx:179
+#: src/view/com/auth/SplashScreen.web.tsx:193
 msgid "Jobs"
 msgstr ""
 
@@ -6620,17 +6627,23 @@ msgstr ""
 msgid "Join"
 msgstr "Join"
 
-#: src/screens/StarterPack/StarterPackLandingScreen.tsx:210
-#: src/screens/StarterPack/StarterPackLandingScreen.tsx:215
-#: src/screens/StarterPack/StarterPackScreen.tsx:478
-#: src/screens/StarterPack/StarterPackScreen.tsx:488
-msgid "Join Bluesky"
-msgstr ""
+#. placeholder {0}: brand.name
+#: src/screens/StarterPack/StarterPackLandingScreen.tsx:212
+#: src/screens/StarterPack/StarterPackLandingScreen.tsx:217
+#: src/screens/StarterPack/StarterPackScreen.tsx:480
+#: src/screens/StarterPack/StarterPackScreen.tsx:490
+msgid "Join {0}"
+msgstr "Join {0}"
 
 #: src/components/intents/GroupChatJoinDialog.tsx:72
 #: src/components/intents/GroupChatJoinDialog.tsx:464
 msgid "Join group chat"
 msgstr "Join group chat"
+
+#: src/view/shell/bottom-bar/BottomBar.tsx:367
+#: src/view/shell/bottom-bar/BottomBarWeb.tsx:244
+msgid "Join now"
+msgstr "Join now"
 
 #: src/components/intents/GroupChatJoinDialog.tsx:189
 #: src/screens/Messages/components/OutgoingRequestListItem.tsx:31
@@ -6638,7 +6651,7 @@ msgid "Join request rescinded."
 msgstr "Join request rescinded."
 
 #: src/components/StarterPack/QrCode.tsx:72
-#: src/view/shell/NavSignupCard.tsx:41
+#: src/view/shell/NavSignupCard.tsx:49
 msgid "Join the conversation"
 msgstr ""
 
@@ -6718,14 +6731,14 @@ msgstr ""
 msgid "Last initiated just now"
 msgstr ""
 
-#: src/screens/Hashtag.tsx:99
+#: src/screens/Hashtag.tsx:100
 #: src/screens/Search/SearchResults.tsx:86
-#: src/screens/Topic.tsx:65
+#: src/screens/Topic.tsx:66
 msgid "Latest"
 msgstr ""
 
-#: src/components/verification/VerificationsDialog.tsx:168
-#: src/components/verification/VerifierDialog.tsx:136
+#: src/components/verification/VerificationsDialog.tsx:170
+#: src/components/verification/VerifierDialog.tsx:138
 #: src/screens/Moderation/VerificationSettings.tsx:50
 #: src/screens/Profile/Header/EditProfileDialog.tsx:346
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:215
@@ -6752,7 +6765,7 @@ msgstr "Learn more about <0>how to use search filters</0>."
 msgid "Learn more about age assurance"
 msgstr ""
 
-#: src/view/com/auth/SplashScreen.web.tsx:167
+#: src/view/com/auth/SplashScreen.web.tsx:181
 msgid "Learn more about Bluesky"
 msgstr ""
 
@@ -6761,13 +6774,13 @@ msgid "Learn more about how inviting friends works"
 msgstr ""
 
 #: src/components/contacts/screens/PhoneInput.tsx:303
-#: src/screens/Onboarding/StepFindContactsIntro/index.tsx:53
+#: src/screens/Onboarding/StepFindContactsIntro/index.tsx:55
 #: src/screens/Settings/FindContactsSettings.tsx:140
 msgctxt "english-only-resource"
 msgid "Learn more about importing contacts"
 msgstr ""
 
-#: src/components/dialogs/ServerInput.tsx:220
+#: src/components/dialogs/ServerInput.tsx:223
 msgid "Learn more about self hosting your PDS."
 msgstr ""
 
@@ -6776,11 +6789,11 @@ msgstr ""
 msgid "Learn more about the moderation applied to this content"
 msgstr ""
 
-#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:150
+#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:151
 msgid "Learn more about these changes and how to share your thoughts with us by <0>reading our blog post.</0>"
 msgstr ""
 
-#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:90
+#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:91
 msgid "Learn more about these changes and how to share your thoughts with us by reading our blog post."
 msgstr ""
 
@@ -6789,8 +6802,8 @@ msgstr ""
 msgid "Learn more about this warning"
 msgstr ""
 
-#: src/components/verification/VerificationsDialog.tsx:153
-#: src/components/verification/VerifierDialog.tsx:122
+#: src/components/verification/VerificationsDialog.tsx:155
+#: src/components/verification/VerifierDialog.tsx:124
 msgctxt "english-only-resource"
 msgid "Learn more about verification on Bluesky"
 msgstr ""
@@ -6808,7 +6821,7 @@ msgstr ""
 msgid "Learn more in your <0>account settings.</0>"
 msgstr ""
 
-#: src/components/dialogs/ServerInput.tsx:222
+#: src/components/dialogs/ServerInput.tsx:225
 #: src/components/moderation/ContentHider.tsx:259
 msgid "Learn more."
 msgstr ""
@@ -6884,7 +6897,7 @@ msgstr ""
 msgid "Let's get your password reset!"
 msgstr ""
 
-#: src/screens/Onboarding/StepFinished/index.tsx:337
+#: src/screens/Onboarding/StepFinished/index.tsx:334
 msgid "Let's go!"
 msgstr ""
 
@@ -6909,7 +6922,7 @@ msgstr ""
 msgid "Like ({0, plural, one {# like} other {# likes}})"
 msgstr ""
 
-#: src/components/ProgressGuide/List.tsx:110
+#: src/components/ProgressGuide/List.tsx:114
 msgid "Like 10 posts"
 msgstr ""
 
@@ -7067,8 +7080,8 @@ msgstr ""
 #: src/view/screens/Lists.tsx:60
 #: src/view/screens/Profile.tsx:233
 #: src/view/screens/Profile.tsx:241
-#: src/view/shell/desktop/LeftNav.tsx:722
-#: src/view/shell/Drawer.tsx:604
+#: src/view/shell/desktop/LeftNav.tsx:726
+#: src/view/shell/Drawer.tsx:619
 msgid "Lists"
 msgstr ""
 
@@ -7186,7 +7199,7 @@ msgid "Logo by @sawaratsuki.bsky.social"
 msgstr ""
 
 #: src/view/shell/desktop/RightNav.tsx:139
-#: src/view/shell/Drawer.tsx:768
+#: src/view/shell/Drawer.tsx:783
 msgid "Logo by <0>@sawaratsuki.bsky.social</0>"
 msgstr ""
 
@@ -7233,7 +7246,7 @@ msgstr ""
 msgid "Manage saved feeds"
 msgstr ""
 
-#: src/screens/Moderation/index.tsx:339
+#: src/screens/Moderation/index.tsx:342
 msgid "Manage verification settings"
 msgstr ""
 
@@ -7248,13 +7261,13 @@ msgstr ""
 
 #: src/screens/Messages/ChatList.tsx:644
 #: src/screens/Messages/ChatList.tsx:648
-#: src/view/shell/bottom-bar/BottomBar.tsx:465
-#: src/view/shell/bottom-bar/BottomBar.tsx:469
+#: src/view/shell/bottom-bar/BottomBar.tsx:493
+#: src/view/shell/bottom-bar/BottomBar.tsx:497
 msgid "Mark all chats as read"
 msgstr "Mark all chats as read"
 
-#: src/view/shell/bottom-bar/BottomBar.tsx:473
-#: src/view/shell/bottom-bar/BottomBar.tsx:477
+#: src/view/shell/bottom-bar/BottomBar.tsx:501
+#: src/view/shell/bottom-bar/BottomBar.tsx:505
 msgid "Mark all requests as read"
 msgstr "Mark all requests as read"
 
@@ -7268,11 +7281,11 @@ msgid "Marked all as read"
 msgstr ""
 
 #: src/screens/Messages/ChatList.tsx:631
-#: src/view/shell/bottom-bar/BottomBar.tsx:444
+#: src/view/shell/bottom-bar/BottomBar.tsx:472
 msgid "Marked all chats as read"
 msgstr "Marked all chats as read"
 
-#: src/view/shell/bottom-bar/BottomBar.tsx:453
+#: src/view/shell/bottom-bar/BottomBar.tsx:481
 msgid "Marked all requests as read"
 msgstr "Marked all requests as read"
 
@@ -7418,7 +7431,7 @@ msgid "Missing media"
 msgstr ""
 
 #: src/Navigation.tsx:177
-#: src/screens/Moderation/index.tsx:100
+#: src/screens/Moderation/index.tsx:102
 msgid "Moderation"
 msgstr ""
 
@@ -7457,7 +7470,7 @@ msgctxt "toast"
 msgid "Moderation list updated"
 msgstr ""
 
-#: src/screens/Moderation/index.tsx:299
+#: src/screens/Moderation/index.tsx:302
 msgid "Moderation lists"
 msgstr ""
 
@@ -7474,18 +7487,13 @@ msgstr ""
 msgid "Moderation states"
 msgstr ""
 
-#: src/screens/Moderation/index.tsx:253
+#: src/screens/Moderation/index.tsx:256
 msgid "Moderation tools"
 msgstr ""
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:56
 #: src/lib/moderation/useModerationCauseDescription.ts:48
 msgid "Moderator has chosen to set a general warning on the content."
-msgstr ""
-
-#: src/view/shell/desktop/Feeds.tsx:106
-#: src/view/shell/desktop/Feeds.tsx:153
-msgid "More feeds"
 msgstr ""
 
 #: src/view/com/composer/select-language/PostLanguageSelect.tsx:125
@@ -7607,7 +7615,7 @@ msgstr "Mute, leave, or remove people anytime. It’s your chat."
 msgid "Muted"
 msgstr "Muted"
 
-#: src/screens/Moderation/index.tsx:314
+#: src/screens/Moderation/index.tsx:317
 msgid "Muted accounts"
 msgstr ""
 
@@ -7625,7 +7633,7 @@ msgstr ""
 msgid "Muted by \"{0}\""
 msgstr ""
 
-#: src/screens/Moderation/index.tsx:284
+#: src/screens/Moderation/index.tsx:287
 msgid "Muted words & tags"
 msgstr ""
 
@@ -7637,8 +7645,8 @@ msgstr ""
 msgid "Mutual group chats"
 msgstr "Mutual group chats"
 
-#: src/components/dialogs/BirthDateSettings.tsx:54
-#: src/components/dialogs/BirthDateSettings.tsx:58
+#: src/components/dialogs/BirthDateSettings.tsx:55
+#: src/components/dialogs/BirthDateSettings.tsx:59
 msgid "My birthdate"
 msgstr "My birthdate"
 
@@ -7679,7 +7687,7 @@ msgstr ""
 msgid "Navigates to the next screen"
 msgstr ""
 
-#: src/view/shell/Drawer.tsx:92
+#: src/view/shell/Drawer.tsx:94
 msgid "Navigates to your profile"
 msgstr ""
 
@@ -7750,7 +7758,7 @@ msgstr ""
 #: src/components/dialogs/nuxs/ActivitySubscriptions.tsx:75
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:74
 #: src/components/dialogs/nuxs/DraftsAnnouncement.tsx:85
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:65
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:66
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:129
 msgid "New Feature"
 msgstr ""
@@ -7817,7 +7825,7 @@ msgid "New post"
 msgstr ""
 
 #: src/view/com/feeds/FeedPage.tsx:179
-#: src/view/shell/desktop/LeftNav.tsx:598
+#: src/view/shell/desktop/LeftNav.tsx:600
 msgctxt "action"
 msgid "New post"
 msgstr ""
@@ -7834,7 +7842,7 @@ msgstr ""
 msgid "New starter pack"
 msgstr ""
 
-#: src/components/NewskieDialog.tsx:122
+#: src/components/NewskieDialog.tsx:124
 msgid "New user info dialog"
 msgstr ""
 
@@ -7858,8 +7866,8 @@ msgstr ""
 #: src/screens/Login/ForgotPasswordForm.tsx:156
 #: src/screens/Login/SetNewPasswordForm.tsx:186
 #: src/screens/Login/SetNewPasswordForm.tsx:192
-#: src/screens/Onboarding/StepFinished/index.tsx:330
-#: src/screens/Onboarding/StepFinished/index.tsx:339
+#: src/screens/Onboarding/StepFinished/index.tsx:327
+#: src/screens/Onboarding/StepFinished/index.tsx:336
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:157
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:165
 #: src/screens/Signup/BackNextButtons.tsx:68
@@ -7878,9 +7886,10 @@ msgstr ""
 msgid "Night"
 msgstr "Night"
 
-#: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:32
-msgid "No ads, no invasive tracking, no engagement traps. Bluesky respects your time and attention."
-msgstr ""
+#. placeholder {0}: brand.name
+#: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:34
+msgid "No ads, no invasive tracking, no engagement traps. {0} respects your time and attention."
+msgstr "No ads, no invasive tracking, no engagement traps. {0} respects your time and attention."
 
 #: src/screens/Settings/AppPasswords.tsx:108
 msgid "No app passwords yet"
@@ -7960,7 +7969,7 @@ msgstr ""
 msgid "No messages yet"
 msgstr ""
 
-#: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:14
+#: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:16
 msgid "No more doomscrolling junk-filled algorithms. Find feeds that work for you, not against you."
 msgstr ""
 
@@ -8178,9 +8187,9 @@ msgstr ""
 #: src/screens/Settings/Settings.tsx:197
 #: src/screens/Settings/Settings.tsx:200
 #: src/view/screens/Notifications.tsx:128
-#: src/view/shell/bottom-bar/BottomBar.tsx:279
-#: src/view/shell/desktop/LeftNav.tsx:687
-#: src/view/shell/Drawer.tsx:552
+#: src/view/shell/bottom-bar/BottomBar.tsx:296
+#: src/view/shell/desktop/LeftNav.tsx:690
+#: src/view/shell/Drawer.tsx:563
 msgid "Notifications"
 msgstr ""
 
@@ -8361,7 +8370,7 @@ msgstr ""
 msgid "Open advanced search options"
 msgstr "Open advanced search options"
 
-#: src/screens/Onboarding/StepProfile/index.tsx:311
+#: src/screens/Onboarding/StepProfile/index.tsx:330
 msgid "Open avatar creator"
 msgstr ""
 
@@ -8440,7 +8449,7 @@ msgstr ""
 msgid "Open moderation debug page"
 msgstr ""
 
-#: src/screens/Moderation/index.tsx:280
+#: src/screens/Moderation/index.tsx:283
 msgid "Open muted words and tags settings"
 msgstr ""
 
@@ -8470,7 +8479,7 @@ msgstr "Open settings"
 msgid "Open share menu"
 msgstr ""
 
-#: src/screens/StarterPack/StarterPackScreen.tsx:582
+#: src/screens/StarterPack/StarterPackScreen.tsx:584
 msgid "Open starter pack menu"
 msgstr ""
 
@@ -8488,7 +8497,7 @@ msgid "Open this group chat"
 msgstr "Open this group chat"
 
 #. placeholder {0}: feedInfo.displayName
-#: src/view/shell/desktop/Feeds.tsx:185
+#: src/view/shell/desktop/Feeds.tsx:188
 msgid "Opens {0} feed"
 msgstr ""
 
@@ -8537,15 +8546,21 @@ msgstr ""
 msgid "Opens device gallery to select up to {MAX_GALLERY_IMAGES, plural, other {# images}}, or a single video or GIF."
 msgstr "Opens device gallery to select up to {MAX_GALLERY_IMAGES, plural, other {# images}}, or a single video or GIF."
 
+#: src/view/com/auth/SplashScreen.tsx:110
+#: src/view/com/auth/SplashScreen.web.tsx:120
+msgid "Opens flow to create a new {brandName} account"
+msgstr "Opens flow to create a new {brandName} account"
+
 #: src/screens/Messages/JoinRequest.tsx:305
-#: src/view/com/auth/SplashScreen.tsx:102
-#: src/view/com/auth/SplashScreen.web.tsx:110
 msgid "Opens flow to create a new Bluesky account"
 msgstr ""
 
+#: src/view/com/auth/SplashScreen.tsx:128
+#: src/view/com/auth/SplashScreen.web.tsx:134
+msgid "Opens flow to sign in to your existing {brandName} account"
+msgstr "Opens flow to sign in to your existing {brandName} account"
+
 #: src/screens/Messages/JoinRequest.tsx:291
-#: src/view/com/auth/SplashScreen.tsx:120
-#: src/view/com/auth/SplashScreen.web.tsx:124
 msgid "Opens flow to sign in to your existing Bluesky account"
 msgstr ""
 
@@ -8591,7 +8606,7 @@ msgstr "Opens the find and invite friends settings"
 msgid "Opens the GIF picker dialog"
 msgstr "Opens the GIF picker dialog"
 
-#: src/view/shell/Drawer.tsx:123
+#: src/view/shell/Drawer.tsx:125
 msgid "Opens the invite friends sheet to share your profile"
 msgstr "Opens the invite friends sheet to share your profile"
 
@@ -8674,7 +8689,7 @@ msgstr ""
 msgid "Other violent content"
 msgstr ""
 
-#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:51
+#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:52
 msgid "Our blog post"
 msgstr ""
 
@@ -8713,7 +8728,7 @@ msgstr "Party GIFs"
 #: src/screens/Settings/AccountSettings.tsx:126
 #: src/screens/Settings/AccountSettings.tsx:130
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:284
-#: src/screens/Signup/StepInfo/index.tsx:255
+#: src/screens/Signup/StepInfo/index.tsx:258
 msgid "Password"
 msgstr ""
 
@@ -8748,15 +8763,15 @@ msgstr ""
 
 #: src/screens/ProfileList/index.tsx:167
 #: src/screens/Search/SearchResults.tsx:99
-#: src/screens/StarterPack/StarterPackScreen.tsx:195
+#: src/screens/StarterPack/StarterPackScreen.tsx:196
 msgid "People"
 msgstr ""
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:164
+#: src/screens/Messages/components/InviteLinkDialog.tsx:165
 msgid "People {ownerName} follows can join instantly"
 msgstr "People {ownerName} follows can join instantly"
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:169
+#: src/screens/Messages/components/InviteLinkDialog.tsx:170
 msgid "People {ownerName} follows can request to join"
 msgstr "People {ownerName} follows can request to join"
 
@@ -8785,11 +8800,11 @@ msgctxt "allow messages from"
 msgid "People I follow"
 msgstr "People I follow"
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:163
+#: src/screens/Messages/components/InviteLinkDialog.tsx:164
 msgid "People I follow can join instantly"
 msgstr "People I follow can join instantly"
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:168
+#: src/screens/Messages/components/InviteLinkDialog.tsx:169
 msgid "People I follow can request to join"
 msgstr "People I follow can request to join"
 
@@ -8926,12 +8941,12 @@ msgstr ""
 msgid "Please check your email inbox for further instructions. It may take a minute or two to arrive."
 msgstr ""
 
-#: src/screens/Signup/state.ts:294
+#: src/screens/Signup/state.ts:311
 msgid "Please choose your handle."
 msgstr ""
 
-#: src/screens/Signup/state.ts:286
-#: src/screens/Signup/StepInfo/index.tsx:150
+#: src/screens/Signup/state.ts:295
+#: src/screens/Signup/StepInfo/index.tsx:152
 msgid "Please choose your password."
 msgstr ""
 
@@ -8939,7 +8954,7 @@ msgstr ""
 msgid "Please click on the link in the email we just sent you to verify your new email address. This is an important step to allow you to continue enjoying all the features of Bluesky."
 msgstr ""
 
-#: src/screens/Signup/state.ts:309
+#: src/screens/Signup/state.ts:326
 msgid "Please complete the verification captcha."
 msgstr ""
 
@@ -8948,7 +8963,7 @@ msgid "Please confirm your email address to upload videos."
 msgstr ""
 
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:102
-#: src/screens/Signup/StepInfo/index.tsx:140
+#: src/screens/Signup/StepInfo/index.tsx:142
 msgid "Please double-check that you have entered your email address correctly."
 msgstr ""
 
@@ -8996,14 +9011,18 @@ msgstr ""
 msgid "Please enter the security code we sent to your previous email address."
 msgstr ""
 
-#: src/screens/Signup/state.ts:270
-#: src/screens/Signup/StepInfo/index.tsx:123
+#: src/screens/Signup/state.ts:279
+#: src/screens/Signup/StepInfo/index.tsx:125
 msgid "Please enter your email."
 msgstr ""
 
-#: src/screens/Signup/StepInfo/index.tsx:116
+#: src/screens/Signup/StepInfo/index.tsx:118
 msgid "Please enter your invite code."
 msgstr ""
+
+#: src/screens/Signup/state.ts:303
+msgid "Please enter your name."
+msgstr "Please enter your name."
 
 #: src/components/dialogs/EmailDialog/screens/Update.tsx:214
 msgid "Please enter your new email address."
@@ -9073,7 +9092,7 @@ msgstr ""
 msgid "Please verify your email"
 msgstr ""
 
-#: src/lib/hooks/useCreateSupportLink.ts:29
+#: src/lib/hooks/useCreateSupportLink.ts:33
 msgid "Please write your message below:"
 msgstr ""
 
@@ -9171,8 +9190,8 @@ msgstr "Post it to Bluesky or share anywhere."
 msgid "Post language selection"
 msgstr ""
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:395
-#: src/screens/Messages/components/InviteLinkDialog.tsx:411
+#: src/screens/Messages/components/InviteLinkDialog.tsx:396
+#: src/screens/Messages/components/InviteLinkDialog.tsx:412
 msgid "Post link"
 msgstr "Post link"
 
@@ -9198,7 +9217,7 @@ msgstr ""
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:257
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:269
 #: src/screens/ProfileList/index.tsx:167
-#: src/screens/StarterPack/StarterPackScreen.tsx:197
+#: src/screens/StarterPack/StarterPackScreen.tsx:198
 #: src/view/screens/Profile.tsx:234
 msgid "Posts"
 msgstr ""
@@ -9277,14 +9296,14 @@ msgstr ""
 msgid "Privacy and Security settings"
 msgstr ""
 
-#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:36
-#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:103
+#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:37
+#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:104
 #: src/Navigation.tsx:336
 #: src/screens/Settings/AboutSettings.tsx:95
 #: src/screens/Settings/AboutSettings.tsx:98
-#: src/view/screens/PrivacyPolicy.tsx:25
-#: src/view/shell/Drawer.tsx:763
-#: src/view/shell/Drawer.tsx:764
+#: src/view/screens/PrivacyPolicy.tsx:26
+#: src/view/shell/Drawer.tsx:778
+#: src/view/shell/Drawer.tsx:779
 msgid "Privacy Policy"
 msgstr ""
 
@@ -9308,10 +9327,10 @@ msgstr ""
 msgid "profile"
 msgstr ""
 
-#: src/view/shell/bottom-bar/BottomBar.tsx:322
-#: src/view/shell/desktop/LeftNav.tsx:745
-#: src/view/shell/Drawer.tsx:91
-#: src/view/shell/Drawer.tsx:655
+#: src/view/shell/bottom-bar/BottomBar.tsx:339
+#: src/view/shell/desktop/LeftNav.tsx:749
+#: src/view/shell/Drawer.tsx:93
+#: src/view/shell/Drawer.tsx:670
 msgid "Profile"
 msgstr ""
 
@@ -9437,11 +9456,11 @@ msgstr ""
 msgid "Re-attach quote"
 msgstr ""
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:433
+#: src/screens/Messages/components/InviteLinkDialog.tsx:434
 msgid "Re-enable invite link"
 msgstr "Re-enable invite link"
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:440
+#: src/screens/Messages/components/InviteLinkDialog.tsx:441
 msgid "Re-enable link"
 msgstr "Re-enable link"
 
@@ -9473,8 +9492,8 @@ msgctxt "english-only-resource"
 msgid "Read about how to use search filters"
 msgstr "Read about how to use search filters"
 
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:162
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:173
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:164
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:175
 msgid "Read blog post"
 msgstr ""
 
@@ -9490,34 +9509,28 @@ msgstr ""
 msgid "Read more replies"
 msgstr ""
 
-#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:113
+#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:114
 msgid "Read our blog post"
 msgstr ""
 
-#: src/view/com/auth/SplashScreen.web.tsx:172
+#. placeholder {0}: brand.name
+#: src/screens/Signup/StepInfo/Policies.tsx:64
+#: src/screens/Signup/StepInfo/Policies.tsx:90
+msgid "Read the {0} Privacy Policy"
+msgstr "Read the {0} Privacy Policy"
+
+#. placeholder {0}: brand.name
+#: src/screens/Signup/StepInfo/Policies.tsx:57
+#: src/screens/Signup/StepInfo/Policies.tsx:77
+msgid "Read the {0} Terms of Service"
+msgstr "Read the {0} Terms of Service"
+
+#: src/view/com/auth/SplashScreen.web.tsx:186
 msgid "Read the Bluesky blog"
 msgstr ""
 
-#: src/screens/Signup/StepInfo/Policies.tsx:53
-#: src/screens/Signup/StepInfo/Policies.tsx:79
-msgid "Read the Bluesky Privacy Policy"
-msgstr ""
-
-#: src/screens/Signup/StepInfo/Policies.tsx:46
-#: src/screens/Signup/StepInfo/Policies.tsx:66
-msgid "Read the Bluesky Terms of Service"
-msgstr ""
-
-#: src/components/WelcomeModal.tsx:149
-msgid "Real conversations."
-msgstr ""
-
-#: src/components/WelcomeModal.tsx:147
-msgid "Real people."
-msgstr ""
-
-#: src/screens/Takendown.tsx:158
-#: src/screens/Takendown.tsx:166
+#: src/screens/Takendown.tsx:159
+#: src/screens/Takendown.tsx:167
 msgid "Reason for appeal"
 msgstr ""
 
@@ -9586,7 +9599,7 @@ msgstr ""
 #: src/screens/Bookmarks.tsx:258
 #: src/screens/Messages/ConversationSettings/Member.tsx:162
 #: src/screens/Messages/ConversationSettings/prompts.tsx:178
-#: src/screens/Moderation/index.tsx:477
+#: src/screens/Moderation/index.tsx:480
 #: src/screens/Settings/Settings.tsx:673
 #: src/view/com/posts/PostFeedErrorMessage.tsx:221
 msgid "Remove"
@@ -9728,7 +9741,7 @@ msgstr ""
 msgid "Remove this feed from your saved feeds"
 msgstr ""
 
-#: src/screens/Moderation/index.tsx:473
+#: src/screens/Moderation/index.tsx:476
 msgid "Remove unavailable moderation services"
 msgstr ""
 
@@ -9737,7 +9750,7 @@ msgid "Remove user from list"
 msgstr ""
 
 #: src/components/verification/VerificationRemovePrompt.tsx:48
-#: src/components/verification/VerificationsDialog.tsx:250
+#: src/components/verification/VerificationsDialog.tsx:253
 #: src/view/com/profile/ProfileMenu.tsx:416
 #: src/view/com/profile/ProfileMenu.tsx:419
 msgid "Remove verification"
@@ -9779,7 +9792,7 @@ msgstr ""
 msgid "Removed from your feeds"
 msgstr ""
 
-#: src/screens/Moderation/index.tsx:187
+#: src/screens/Moderation/index.tsx:190
 msgid "Removed unavailable services"
 msgstr ""
 
@@ -9942,8 +9955,8 @@ msgstr ""
 msgid "Report sent"
 msgstr "Report sent"
 
-#: src/screens/StarterPack/StarterPackScreen.tsx:657
-#: src/screens/StarterPack/StarterPackScreen.tsx:660
+#: src/screens/StarterPack/StarterPackScreen.tsx:659
+#: src/screens/StarterPack/StarterPackScreen.tsx:662
 msgid "Report starter pack"
 msgstr ""
 
@@ -10009,7 +10022,7 @@ msgstr ""
 #: src/components/PostControls/RepostButton.tsx:146
 #: src/components/PostControls/RepostButton.web.tsx:43
 #: src/components/PostControls/RepostButton.web.tsx:103
-#: src/screens/StarterPack/StarterPackScreen.tsx:577
+#: src/screens/StarterPack/StarterPackScreen.tsx:579
 msgid "Repost or quote post"
 msgstr ""
 
@@ -10089,7 +10102,7 @@ msgstr ""
 msgid "Require an email code to sign in to your account."
 msgstr ""
 
-#: src/screens/Signup/StepInfo/index.tsx:204
+#: src/screens/Signup/StepInfo/index.tsx:207
 msgid "Required for this provider"
 msgstr ""
 
@@ -10202,7 +10215,7 @@ msgstr ""
 
 #: src/components/Error.tsx:68
 #: src/screens/List/ListHiddenScreen.tsx:223
-#: src/screens/StarterPack/StarterPackScreen.tsx:801
+#: src/screens/StarterPack/StarterPackScreen.tsx:803
 msgid "Return to previous page"
 msgstr ""
 
@@ -10226,7 +10239,7 @@ msgstr ""
 msgid "Sad GIFs"
 msgstr "Sad GIFs"
 
-#: src/components/dialogs/BirthDateSettings.tsx:200
+#: src/components/dialogs/BirthDateSettings.tsx:199
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:309
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:324
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:668
@@ -10249,7 +10262,7 @@ msgstr "Sad GIFs"
 msgid "Save"
 msgstr ""
 
-#: src/components/dialogs/BirthDateSettings.tsx:193
+#: src/components/dialogs/BirthDateSettings.tsx:192
 msgid "Save birthdate"
 msgstr ""
 
@@ -10305,8 +10318,12 @@ msgstr ""
 msgid "Save to my feeds"
 msgstr ""
 
-#: src/view/shell/desktop/LeftNav.tsx:732
-#: src/view/shell/Drawer.tsx:630
+#: src/view/shell/bottom-bar/BottomBar.tsx:233
+msgid "Saved"
+msgstr "Saved"
+
+#: src/view/shell/desktop/LeftNav.tsx:736
+#: src/view/shell/Drawer.tsx:645
 msgctxt "link to bookmarks screen"
 msgid "Saved"
 msgstr ""
@@ -10327,7 +10344,7 @@ msgstr ""
 msgid "Saved to your feeds"
 msgstr ""
 
-#: src/components/NewskieDialog.tsx:141
+#: src/components/NewskieDialog.tsx:143
 #: src/view/com/notifications/NotificationFeedItem.tsx:905
 #: src/view/com/notifications/NotificationFeedItem.tsx:930
 msgid "Say hello!"
@@ -10377,10 +10394,9 @@ msgstr ""
 #: src/components/forms/SearchInput.tsx:53
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:250
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:256
-#: src/screens/Search/Shell.tsx:535
-#: src/screens/Search/Shell.tsx:585
-#: src/screens/Search/Shell.tsx:730
-#: src/view/shell/bottom-bar/BottomBar.tsx:216
+#: src/screens/Search/Shell.tsx:536
+#: src/screens/Search/Shell.tsx:586
+#: src/screens/Search/Shell.tsx:732
 msgid "Search"
 msgstr ""
 
@@ -10438,7 +10454,7 @@ msgstr "Search for people"
 msgid "Search GIFs"
 msgstr ""
 
-#: src/screens/Hashtag.tsx:224
+#: src/screens/Hashtag.tsx:225
 #: src/screens/Search/SearchResults.tsx:430
 msgid "Search is currently unavailable when logged out"
 msgstr ""
@@ -10512,7 +10528,7 @@ msgstr ""
 msgid "See #{tag} posts by user"
 msgstr ""
 
-#: src/view/com/auth/SplashScreen.web.tsx:177
+#: src/view/com/auth/SplashScreen.web.tsx:191
 msgid "See jobs at Bluesky"
 msgstr ""
 
@@ -10695,7 +10711,7 @@ msgstr ""
 msgid "Select which languages you want your subscribed feeds to include. If none are selected, all languages will be shown."
 msgstr ""
 
-#: src/screens/Signup/StepInfo/index.tsx:297
+#: src/screens/Signup/StepInfo/index.tsx:300
 msgid "Select your date of birth"
 msgstr ""
 
@@ -10739,7 +10755,7 @@ msgstr ""
 msgid "Send error report"
 msgstr "Send error report"
 
-#: src/view/shell/Drawer.tsx:420
+#: src/view/shell/Drawer.tsx:427
 msgid "Send feedback"
 msgstr ""
 
@@ -10785,7 +10801,7 @@ msgstr "Sent at {0}"
 msgid "Sent to our phone number verification provider Plivo"
 msgstr ""
 
-#: src/components/dialogs/ServerInput.tsx:174
+#: src/components/dialogs/ServerInput.tsx:177
 msgid "Server address"
 msgstr ""
 
@@ -10802,7 +10818,7 @@ msgstr ""
 msgid "Set precisely which groups of people can reply to your post"
 msgstr ""
 
-#: src/screens/Onboarding/Layout.tsx:48
+#: src/screens/Onboarding/Layout.tsx:50
 msgid "Set up your account"
 msgstr ""
 
@@ -10820,8 +10836,8 @@ msgstr ""
 
 #: src/Navigation.tsx:213
 #: src/screens/Settings/Settings.tsx:98
-#: src/view/shell/desktop/LeftNav.tsx:755
-#: src/view/shell/Drawer.tsx:668
+#: src/view/shell/desktop/LeftNav.tsx:759
+#: src/view/shell/Drawer.tsx:683
 msgid "Settings"
 msgstr ""
 
@@ -10896,11 +10912,11 @@ msgstr ""
 #: src/components/MediaPreview.tsx:237
 #: src/components/Post/Embed/ImageContextMenu.tsx:74
 #: src/components/StarterPack/QrCodeDialog.tsx:198
-#: src/screens/Hashtag.tsx:132
-#: src/screens/Messages/components/InviteLinkDialog.tsx:415
-#: src/screens/Messages/components/InviteLinkDialog.tsx:426
-#: src/screens/StarterPack/StarterPackScreen.tsx:447
-#: src/screens/Topic.tsx:90
+#: src/screens/Hashtag.tsx:133
+#: src/screens/Messages/components/InviteLinkDialog.tsx:416
+#: src/screens/Messages/components/InviteLinkDialog.tsx:427
+#: src/screens/StarterPack/StarterPackScreen.tsx:449
+#: src/screens/Topic.tsx:91
 msgid "Share"
 msgstr ""
 
@@ -10959,11 +10975,11 @@ msgstr ""
 msgid "Share this feed"
 msgstr ""
 
-#: src/screens/Search/Shell.tsx:617
+#: src/screens/Search/Shell.tsx:618
 msgid "Share this search"
 msgstr "Share this search"
 
-#: src/screens/StarterPack/StarterPackScreen.tsx:440
+#: src/screens/StarterPack/StarterPackScreen.tsx:442
 msgid "Share this starter pack"
 msgstr ""
 
@@ -10975,8 +10991,8 @@ msgstr ""
 #: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:135
 #: src/screens/ProfileList/components/MoreOptionsMenu.tsx:160
 #: src/screens/ProfileList/components/MoreOptionsMenu.tsx:166
-#: src/screens/StarterPack/StarterPackScreen.tsx:638
-#: src/screens/StarterPack/StarterPackScreen.tsx:646
+#: src/screens/StarterPack/StarterPackScreen.tsx:640
+#: src/screens/StarterPack/StarterPackScreen.tsx:648
 #: src/view/com/profile/ProfileMenu.tsx:280
 #: src/view/com/profile/ProfileMenu.tsx:292
 msgid "Share via..."
@@ -11117,11 +11133,11 @@ msgstr ""
 msgid "Shows the content"
 msgstr ""
 
-#: src/components/dialogs/Signin.tsx:98
-#: src/components/dialogs/Signin.tsx:100
-#: src/components/WelcomeModal.tsx:197
-#: src/components/WelcomeModal.tsx:209
-#: src/screens/Hashtag.tsx:228
+#: src/components/dialogs/Signin.tsx:101
+#: src/components/dialogs/Signin.tsx:103
+#: src/components/WelcomeModal.tsx:185
+#: src/components/WelcomeModal.tsx:194
+#: src/screens/Hashtag.tsx:229
 #: src/screens/Login/index.tsx:140
 #: src/screens/Login/index.tsx:161
 #: src/screens/Login/LoginForm.tsx:179
@@ -11130,16 +11146,16 @@ msgstr ""
 #: src/screens/Messages/JoinRequest.tsx:290
 #: src/screens/Messages/JoinRequest.tsx:296
 #: src/screens/Search/SearchResults.tsx:433
-#: src/view/com/auth/SplashScreen.tsx:118
-#: src/view/com/auth/SplashScreen.tsx:124
-#: src/view/com/auth/SplashScreen.web.tsx:122
-#: src/view/com/auth/SplashScreen.web.tsx:130
-#: src/view/shell/bottom-bar/BottomBar.tsx:360
-#: src/view/shell/bottom-bar/BottomBar.tsx:364
-#: src/view/shell/bottom-bar/BottomBarWeb.tsx:250
-#: src/view/shell/bottom-bar/BottomBarWeb.tsx:255
-#: src/view/shell/NavSignupCard.tsx:58
-#: src/view/shell/NavSignupCard.tsx:63
+#: src/view/com/auth/SplashScreen.tsx:126
+#: src/view/com/auth/SplashScreen.tsx:132
+#: src/view/com/auth/SplashScreen.web.tsx:132
+#: src/view/com/auth/SplashScreen.web.tsx:140
+#: src/view/shell/bottom-bar/BottomBar.tsx:388
+#: src/view/shell/bottom-bar/BottomBar.tsx:392
+#: src/view/shell/bottom-bar/BottomBarWeb.tsx:264
+#: src/view/shell/bottom-bar/BottomBarWeb.tsx:269
+#: src/view/shell/NavSignupCard.tsx:66
+#: src/view/shell/NavSignupCard.tsx:71
 msgid "Sign in"
 msgstr ""
 
@@ -11157,9 +11173,14 @@ msgstr ""
 msgid "Sign in or create an account"
 msgstr ""
 
-#: src/components/dialogs/Signin.tsx:76
+#: src/components/dialogs/Signin.tsx:79
 msgid "Sign in or create your account to join the conversation!"
 msgstr ""
+
+#. placeholder {0}: getActiveBrand().name
+#: src/components/dialogs/Signin.tsx:49
+msgid "Sign in to {0} or create a new account"
+msgstr "Sign in to {0} or create a new account"
 
 #: src/screens/Messages/JoinRequest.tsx:216
 msgid "Sign in to accept invite."
@@ -11167,10 +11188,6 @@ msgstr "Sign in to accept invite."
 
 #: src/components/AccountList.tsx:70
 msgid "Sign in to account that is not listed"
-msgstr ""
-
-#: src/components/dialogs/Signin.tsx:47
-msgid "Sign in to Bluesky or create a new account"
 msgstr ""
 
 #: src/screens/Messages/JoinRequest.tsx:215
@@ -11187,19 +11204,19 @@ msgstr ""
 #: src/screens/Settings/Settings.tsx:299
 #: src/screens/SignupQueued.tsx:94
 #: src/screens/SignupQueued.tsx:97
-#: src/screens/Takendown.tsx:88
-#: src/view/shell/desktop/LeftNav.tsx:227
-#: src/view/shell/desktop/LeftNav.tsx:282
-#: src/view/shell/desktop/LeftNav.tsx:285
+#: src/screens/Takendown.tsx:89
+#: src/view/shell/desktop/LeftNav.tsx:229
+#: src/view/shell/desktop/LeftNav.tsx:284
+#: src/view/shell/desktop/LeftNav.tsx:287
 msgid "Sign out"
 msgstr ""
 
-#: src/screens/Takendown.tsx:91
+#: src/screens/Takendown.tsx:92
 msgid "Sign Out"
 msgstr ""
 
 #: src/screens/Settings/Settings.tsx:296
-#: src/view/shell/desktop/LeftNav.tsx:224
+#: src/view/shell/desktop/LeftNav.tsx:226
 msgid "Sign out?"
 msgstr ""
 
@@ -11221,10 +11238,10 @@ msgstr "Since"
 
 #: src/components/contacts/screens/PhoneInput.tsx:163
 #: src/components/contacts/screens/VerifyNumber.tsx:205
-#: src/screens/Onboarding/StepFindContactsIntro/index.tsx:86
-#: src/screens/Onboarding/StepFindContactsIntro/index.tsx:90
-#: src/screens/Onboarding/StepFinished/index.tsx:295
-#: src/screens/Onboarding/StepFinished/index.tsx:317
+#: src/screens/Onboarding/StepFindContactsIntro/index.tsx:88
+#: src/screens/Onboarding/StepFindContactsIntro/index.tsx:92
+#: src/screens/Onboarding/StepFinished/index.tsx:292
+#: src/screens/Onboarding/StepFinished/index.tsx:314
 #: src/screens/Onboarding/StepSuggestedAccounts/index.tsx:281
 #: src/screens/Onboarding/StepSuggestedStarterpacks/index.tsx:105
 #: src/screens/StarterPack/Wizard/index.tsx:206
@@ -11240,8 +11257,8 @@ msgstr ""
 msgid "Skip empty posts?"
 msgstr "Skip empty posts?"
 
-#: src/screens/Onboarding/StepFinished/index.tsx:288
-#: src/screens/Onboarding/StepFinished/index.tsx:314
+#: src/screens/Onboarding/StepFinished/index.tsx:285
+#: src/screens/Onboarding/StepFinished/index.tsx:311
 msgid "Skip introduction and start using your account"
 msgstr ""
 
@@ -11266,19 +11283,15 @@ msgstr ""
 msgid "So many thoughts, you should post one"
 msgstr ""
 
-#: src/components/WelcomeModal.tsx:151
-msgid "Social media you control."
-msgstr ""
-
 #: src/lib/interests.ts:58
 msgid "Software Dev"
 msgstr ""
 
-#: src/screens/Moderation/index.tsx:466
+#: src/screens/Moderation/index.tsx:469
 msgid "Some moderation services in your list are no longer available."
 msgstr ""
 
-#: src/components/verification/VerificationsDialog.tsx:122
+#: src/components/verification/VerificationsDialog.tsx:123
 msgid "Some of your verifications are invalid."
 msgstr ""
 
@@ -11354,7 +11367,7 @@ msgstr ""
 msgid "Something went wrong, please try again"
 msgstr ""
 
-#: src/screens/Moderation/index.tsx:112
+#: src/screens/Moderation/index.tsx:114
 #: src/screens/Profile/Sections/Labels.tsx:184
 msgid "Something went wrong, please try again."
 msgstr ""
@@ -11379,8 +11392,8 @@ msgstr ""
 msgid "Sorry, we're unable to load account suggestions at this time."
 msgstr ""
 
-#: src/App.tsx:138
-#: src/App.web.tsx:117
+#: src/App.tsx:140
+#: src/App.web.tsx:119
 msgid "Sorry! Your session expired. Please sign in again."
 msgstr ""
 
@@ -11466,7 +11479,7 @@ msgstr ""
 msgid "Starter pack by you"
 msgstr ""
 
-#: src/screens/StarterPack/StarterPackScreen.tsx:765
+#: src/screens/StarterPack/StarterPackScreen.tsx:767
 msgid "Starter pack is invalid"
 msgstr ""
 
@@ -11496,7 +11509,7 @@ msgstr ""
 #. placeholder {0}: state.activeStepIndex + 1
 #. placeholder {1}: state.serviceDescription && !state.serviceDescription.phoneVerificationRequired ? '2' : '3'
 #. placeholder {1}: state.totalSteps
-#: src/screens/Onboarding/Layout.tsx:226
+#: src/screens/Onboarding/Layout.tsx:233
 #: src/screens/Signup/index.tsx:181
 msgid "Step {0} of {1}"
 msgstr ""
@@ -11531,11 +11544,11 @@ msgstr ""
 msgid "Submit"
 msgstr ""
 
-#: src/screens/Takendown.tsx:76
+#: src/screens/Takendown.tsx:77
 msgid "Submit appeal"
 msgstr ""
 
-#: src/screens/Takendown.tsx:80
+#: src/screens/Takendown.tsx:81
 msgid "Submit Appeal"
 msgstr ""
 
@@ -11656,16 +11669,16 @@ msgstr "Suspended accounts cannot participate in chat."
 #: src/screens/Settings/Settings.tsx:122
 #: src/screens/Settings/Settings.tsx:134
 #: src/screens/Settings/Settings.tsx:615
-#: src/view/shell/desktop/LeftNav.tsx:262
+#: src/view/shell/desktop/LeftNav.tsx:264
 msgid "Switch account"
 msgstr ""
 
-#: src/view/shell/desktop/LeftNav.tsx:124
+#: src/view/shell/desktop/LeftNav.tsx:126
 msgid "Switch accounts"
 msgstr ""
 
 #. placeholder {0}: sanitizeHandle( profile?.handle ?? account.handle, '@', )
-#: src/view/shell/desktop/LeftNav.tsx:364
+#: src/view/shell/desktop/LeftNav.tsx:366
 msgid "Switch to {0}"
 msgstr ""
 
@@ -11707,11 +11720,11 @@ msgstr ""
 msgid "Tap for more information"
 msgstr ""
 
-#: src/screens/Signup/StepInfo/index.tsx:323
+#: src/screens/Signup/StepInfo/index.tsx:326
 msgid "Tap here to update your location with GPS."
 msgstr "Tap here to update your location with GPS."
 
-#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:165
+#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:166
 msgid "Tap to acknowledge that you understand and agree to these updates and continue using Bluesky"
 msgstr ""
 
@@ -11781,7 +11794,7 @@ msgstr ""
 msgid "Task complete - 10 likes!"
 msgstr ""
 
-#: src/components/ProgressGuide/List.tsx:111
+#: src/components/ProgressGuide/List.tsx:115
 msgid "Teach our algorithm what you like"
 msgstr ""
 
@@ -11806,15 +11819,15 @@ msgstr "Temporarily deactivate your account"
 msgid "Terms"
 msgstr ""
 
-#: src/components/dialogs/BirthDateSettings.tsx:181
-#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:31
-#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:98
+#: src/components/dialogs/BirthDateSettings.tsx:180
+#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:32
+#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:99
 #: src/Navigation.tsx:341
 #: src/screens/Settings/AboutSettings.tsx:87
 #: src/screens/Settings/AboutSettings.tsx:90
-#: src/view/screens/TermsOfService.tsx:25
-#: src/view/shell/Drawer.tsx:756
-#: src/view/shell/Drawer.tsx:758
+#: src/view/screens/TermsOfService.tsx:26
+#: src/view/shell/Drawer.tsx:771
+#: src/view/shell/Drawer.tsx:773
 msgid "Terms of Service"
 msgstr ""
 
@@ -11845,16 +11858,16 @@ msgstr ""
 msgid "That contains the following:"
 msgstr ""
 
-#: src/screens/StarterPack/StarterPackScreen.tsx:115
 #: src/screens/StarterPack/StarterPackScreen.tsx:116
-#: src/screens/StarterPack/StarterPackScreen.tsx:160
+#: src/screens/StarterPack/StarterPackScreen.tsx:117
 #: src/screens/StarterPack/StarterPackScreen.tsx:161
+#: src/screens/StarterPack/StarterPackScreen.tsx:162
 #: src/screens/StarterPack/Wizard/index.tsx:116
 #: src/screens/StarterPack/Wizard/index.tsx:126
 msgid "That starter pack could not be found."
 msgstr ""
 
-#: src/screens/Signup/StepHandle/index.tsx:81
+#: src/screens/Signup/StepHandle/index.tsx:93
 msgid "That username is already taken"
 msgstr ""
 
@@ -11865,6 +11878,11 @@ msgstr ""
 #: src/screens/VideoFeed/index.tsx:1141
 msgid "That's everything!"
 msgstr ""
+
+#. placeholder {0}: brand.name
+#: src/screens/Moderation/index.tsx:418
+msgid "The {0} web application"
+msgstr "The {0} web application"
 
 #: src/components/moderation/BlockDialog.tsx:153
 #: src/screens/Profile/Header/ProfileHeaderStandard.tsx:184
@@ -11882,19 +11900,15 @@ msgstr ""
 msgid "The author of this thread has hidden this reply."
 msgstr ""
 
-#: src/components/dialogs/BirthDateSettings.tsx:169
+#: src/components/dialogs/BirthDateSettings.tsx:170
 msgid "The birthdate you've entered means you are under 18 years old. Certain content and features may be unavailable to you."
 msgstr ""
 
-#: src/screens/Moderation/index.tsx:415
-msgid "The Bluesky web application"
-msgstr ""
-
-#: src/view/screens/CommunityGuidelines.tsx:32
+#: src/view/screens/CommunityGuidelines.tsx:33
 msgid "The Community Guidelines have been moved to <0/>"
 msgstr ""
 
-#: src/view/screens/CopyrightPolicy.tsx:29
+#: src/view/screens/CopyrightPolicy.tsx:30
 msgid "The Copyright Policy has been moved to <0/>"
 msgstr ""
 
@@ -11906,9 +11920,10 @@ msgstr ""
 msgid "The Discover feed now knows what you like"
 msgstr ""
 
-#: src/screens/StarterPack/StarterPackLandingScreen.tsx:332
-msgid "The experience is better in the app. Download Bluesky now and we'll pick back up where you left off."
-msgstr ""
+#. placeholder {0}: brand.name
+#: src/screens/StarterPack/StarterPackLandingScreen.tsx:334
+msgid "The experience is better in the app. Download {0} now and we'll pick back up where you left off."
+msgstr "The experience is better in the app. Download {0} now and we'll pick back up where you left off."
 
 #: src/view/com/posts/FeedShutdownMsg.tsx:70
 msgid "The feed has been replaced with Discover."
@@ -11943,7 +11958,7 @@ msgstr "The member limit has been reached."
 msgid "The post you’re replying to was marked as being written in {suggestedLanguageName} by its author. Would you like to reply in <0>{suggestedLanguageName}</0>?"
 msgstr "The post you’re replying to was marked as being written in {suggestedLanguageName} by its author. Would you like to reply in <0>{suggestedLanguageName}</0>?"
 
-#: src/view/screens/PrivacyPolicy.tsx:29
+#: src/view/screens/PrivacyPolicy.tsx:30
 msgid "The Privacy Policy has been moved to <0/>"
 msgstr ""
 
@@ -11957,7 +11972,7 @@ msgstr "The selected video is larger than {VIDEO_MAX_SIZE_MB} MB. Please try ag
 msgid "The server appears to be experiencing issues. Please try again in a few moments."
 msgstr ""
 
-#: src/screens/StarterPack/StarterPackScreen.tsx:775
+#: src/screens/StarterPack/StarterPackScreen.tsx:777
 msgid "The starter pack that you are trying to view is invalid. You may delete this starter pack instead."
 msgstr ""
 
@@ -11969,7 +11984,7 @@ msgstr ""
 msgid "The support form has been moved. If you need help, please <0/> or visit {HELP_DESK_URL} to get in touch with us."
 msgstr ""
 
-#: src/view/screens/TermsOfService.tsx:29
+#: src/view/screens/TermsOfService.tsx:30
 msgid "The Terms of Service have been moved to"
 msgstr ""
 
@@ -11987,11 +12002,11 @@ msgstr ""
 msgid "Theme"
 msgstr ""
 
-#: src/components/dialogs/BirthDateSettings.tsx:106
+#: src/components/dialogs/BirthDateSettings.tsx:107
 msgid "There is a limit to how often you can change your birthdate. You may need to wait a day or two before updating it again."
 msgstr ""
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:519
+#: src/screens/Messages/components/InviteLinkDialog.tsx:520
 msgid "There is no invite link for this group chat."
 msgstr "There is no invite link for this group chat."
 
@@ -12029,7 +12044,7 @@ msgid "There was an issue fetching notifications. Tap here to try again."
 msgstr ""
 
 #: src/screens/Search/Explore.tsx:1027
-#: src/view/com/posts/PostFeed.tsx:777
+#: src/view/com/posts/PostFeed.tsx:784
 msgid "There was an issue fetching posts. Tap here to try again."
 msgstr ""
 
@@ -12141,7 +12156,7 @@ msgstr "They won’t be able to rejoin unless you invite them again."
 msgid "This {screenDescription} has been flagged:"
 msgstr ""
 
-#: src/components/verification/VerificationsDialog.tsx:89
+#: src/components/verification/VerificationsDialog.tsx:90
 msgid "This account has a checkmark because it's been verified by trusted sources."
 msgstr ""
 
@@ -12149,7 +12164,7 @@ msgstr ""
 msgid "This account has been marked as automated by its owner."
 msgstr "This account has been marked as automated by its owner."
 
-#: src/components/verification/VerificationsDialog.tsx:94
+#: src/components/verification/VerificationsDialog.tsx:95
 msgid "This account has one or more attempted verifications, but it is not currently verified."
 msgstr ""
 
@@ -12299,11 +12314,11 @@ msgstr "This group is locked by a moderation action on the owner"
 msgid "This handle is reserved. Please try a different one."
 msgstr ""
 
-#: src/screens/Onboarding/StepProfile/index.tsx:142
+#: src/screens/Onboarding/StepProfile/index.tsx:145
 msgid "This image could not be used. Try a different format like .jpg or .png."
 msgstr "This image could not be used. Try a different format like .jpg or .png."
 
-#: src/components/dialogs/BirthDateSettings.tsx:62
+#: src/components/dialogs/BirthDateSettings.tsx:63
 msgid "This information is private and not shared with other users."
 msgstr ""
 
@@ -12418,7 +12433,7 @@ msgstr ""
 msgid "This screen is only available for group conversations."
 msgstr "This screen is only available for group conversations."
 
-#: src/screens/Signup/StepInfo/Policies.tsx:32
+#: src/screens/Signup/StepInfo/Policies.tsx:43
 msgid "This service has not provided terms of service or a privacy policy."
 msgstr ""
 
@@ -12469,7 +12484,7 @@ msgstr ""
 msgid "This user is included in the <0>{0}</0> list which you have muted."
 msgstr ""
 
-#: src/components/NewskieDialog.tsx:49
+#: src/components/NewskieDialog.tsx:50
 msgid "This user is new here. Press for more info about when they joined."
 msgstr ""
 
@@ -12561,7 +12576,7 @@ msgstr "To log out, <0>click here</0>. Or if you’d prefer, you can <1>delete y
 msgid "Today"
 msgstr ""
 
-#: src/screens/Moderation/index.tsx:392
+#: src/screens/Moderation/index.tsx:395
 msgid "Toggle to enable or disable adult content"
 msgstr ""
 
@@ -12581,9 +12596,9 @@ msgstr ""
 msgid "Too many contacts - you've exceeded the number of contacts you can import to find your friends"
 msgstr ""
 
-#: src/screens/Hashtag.tsx:88
+#: src/screens/Hashtag.tsx:89
 #: src/screens/Search/SearchResults.tsx:73
-#: src/screens/Topic.tsx:59
+#: src/screens/Topic.tsx:60
 msgid "Top"
 msgstr ""
 
@@ -12650,7 +12665,7 @@ msgstr ""
 msgid "Trolling"
 msgstr ""
 
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:142
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:143
 msgid "Trust emerges from relationships, communities, and shared context, so we’re also enabling <0>trusted verifiers</0>: organizations that can directly issue verification."
 msgstr ""
 
@@ -12724,7 +12739,7 @@ msgstr ""
 msgid "Unable to contact your service. Please check your Internet connection."
 msgstr ""
 
-#: src/screens/StarterPack/StarterPackScreen.tsx:700
+#: src/screens/StarterPack/StarterPackScreen.tsx:702
 msgid "Unable to delete"
 msgstr ""
 
@@ -12856,7 +12871,7 @@ msgstr ""
 msgid "Unfortunately, your declared age indicates that you are not old enough to access Bluesky in your region."
 msgstr ""
 
-#: src/components/verification/VerificationsDialog.tsx:209
+#: src/components/verification/VerificationsDialog.tsx:212
 msgid "Unknown verifier"
 msgstr ""
 
@@ -13032,9 +13047,9 @@ msgstr ""
 msgid "Update in Lists"
 msgstr "Update in Lists"
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:239
-#: src/screens/Messages/components/InviteLinkDialog.tsx:275
-#: src/screens/Messages/components/InviteLinkDialog.tsx:303
+#: src/screens/Messages/components/InviteLinkDialog.tsx:240
+#: src/screens/Messages/components/InviteLinkDialog.tsx:276
+#: src/screens/Messages/components/InviteLinkDialog.tsx:304
 msgid "Update invite link"
 msgstr "Update invite link"
 
@@ -13064,7 +13079,7 @@ msgctxt "toast"
 msgid "Updating reply visibility failed"
 msgstr ""
 
-#: src/screens/Onboarding/StepProfile/index.tsx:315
+#: src/screens/Onboarding/StepProfile/index.tsx:335
 msgid "Upload a photo instead"
 msgstr ""
 
@@ -13204,15 +13219,19 @@ msgctxt "toast"
 msgid "User list updated"
 msgstr ""
 
-#: src/screens/Signup/StepHandle/index.tsx:231
+#: src/screens/Signup/StepHandle/index.tsx:191
+msgid "Username"
+msgstr "Username"
+
+#: src/screens/Signup/StepHandle/index.tsx:281
 msgid "Username cannot be longer than {MAX_SERVICE_HANDLE_LENGTH, plural, other {# characters}}"
 msgstr ""
 
-#: src/screens/Signup/StepHandle/index.tsx:215
+#: src/screens/Signup/StepHandle/index.tsx:265
 msgid "Username cannot begin or end with a hyphen"
 msgstr ""
 
-#: src/screens/Signup/StepHandle/index.tsx:219
+#: src/screens/Signup/StepHandle/index.tsx:269
 msgid "Username must only contain letters (a-z), numbers, and hyphens"
 msgstr ""
 
@@ -13238,7 +13257,7 @@ msgstr ""
 msgid "Verification failed, please try again."
 msgstr ""
 
-#: src/screens/Moderation/index.tsx:344
+#: src/screens/Moderation/index.tsx:347
 msgid "Verification settings"
 msgstr ""
 
@@ -13251,7 +13270,7 @@ msgstr ""
 msgid "Verifications on Bluesky work differently than on other platforms. <0>Learn more here.</0>"
 msgstr ""
 
-#: src/components/verification/VerificationsDialog.tsx:105
+#: src/components/verification/VerificationsDialog.tsx:106
 msgid "Verified by:"
 msgstr ""
 
@@ -13483,8 +13502,8 @@ msgstr ""
 
 #: src/components/interstitials/TrendingVideos.tsx:200
 #: src/components/interstitials/TrendingVideos.tsx:222
-#: src/screens/Search/modules/ExploreTrendingVideos.tsx:191
-#: src/screens/Search/modules/ExploreTrendingVideos.tsx:210
+#: src/screens/Search/modules/ExploreTrendingVideos.tsx:197
+#: src/screens/Search/modules/ExploreTrendingVideos.tsx:216
 msgid "View more"
 msgstr ""
 
@@ -13541,24 +13560,19 @@ msgstr ""
 msgid "View video"
 msgstr ""
 
-#: src/screens/Moderation/index.tsx:324
+#: src/screens/Moderation/index.tsx:327
 msgid "View your blocked accounts"
 msgstr ""
 
-#: src/screens/Moderation/index.tsx:264
+#: src/screens/Moderation/index.tsx:267
 msgid "View your default post interaction settings"
 msgstr ""
 
-#: src/view/com/home/HomeHeaderLayout.web.tsx:59
-#: src/view/com/home/HomeHeaderLayoutMobile.tsx:84
-msgid "View your feeds and explore more"
-msgstr ""
-
-#: src/screens/Moderation/index.tsx:294
+#: src/screens/Moderation/index.tsx:297
 msgid "View your moderation lists"
 msgstr ""
 
-#: src/screens/Moderation/index.tsx:309
+#: src/screens/Moderation/index.tsx:312
 msgid "View your muted accounts"
 msgstr ""
 
@@ -13627,11 +13641,11 @@ msgstr "We could not connect to the service that provides this custom feed. It m
 msgid "We could not find this list. It was probably deleted."
 msgstr ""
 
-#: src/screens/Hashtag.tsx:259
+#: src/screens/Hashtag.tsx:260
 msgid "We couldn't find any results for that tag."
 msgstr ""
 
-#: src/screens/Topic.tsx:167
+#: src/screens/Topic.tsx:168
 msgid "We couldn't find any results for that topic."
 msgstr ""
 
@@ -13701,11 +13715,11 @@ msgstr ""
 msgid "We were unable to load the age assurance configuration for your region, probably due to a network error. Some content and features may be unavailable temporarily. Please try again later."
 msgstr ""
 
-#: src/components/dialogs/BirthDateSettings.tsx:41
+#: src/components/dialogs/BirthDateSettings.tsx:42
 msgid "We were unable to load your birthdate preferences. Please try again."
 msgstr ""
 
-#: src/screens/Moderation/index.tsx:492
+#: src/screens/Moderation/index.tsx:495
 msgid "We were unable to load your configured labelers at this time."
 msgstr ""
 
@@ -13731,11 +13745,11 @@ msgstr ""
 msgid "We'll use this to help customize your experience."
 msgstr ""
 
-#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:140
+#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:141
 msgid "We're also updating our <0>Community Guidelines</0>, and we want your input! These new guidelines will take effect on October 15th, 2025."
 msgstr ""
 
-#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:83
+#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:84
 msgid "We're also updating our Community Guidelines, and we want your input! These new guidelines will take effect on October 15th, 2025."
 msgstr ""
 
@@ -13758,7 +13772,7 @@ msgstr ""
 msgid "We’re having network issues, try again"
 msgstr "We’re having network issues, try again"
 
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:97
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:98
 msgid "We’re introducing a new layer of verification on Bluesky — an easy-to-see checkmark."
 msgstr ""
 
@@ -13801,19 +13815,19 @@ msgstr ""
 msgid "We're sorry! You can only subscribe to twenty labelers, and you've reached your limit of twenty."
 msgstr ""
 
-#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:123
+#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:124
 msgid "We’re updating our <0>Terms of Service</0>, <1>Privacy Policy</1>, and <2>Copyright Policy</2>, effective September 15th, 2025."
 msgstr ""
 
-#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:64
+#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:65
 msgid "We're updating our policies"
 msgstr ""
 
-#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:77
+#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:78
 msgid "We’re updating our Terms of Service, Privacy Policy, and Copyright Policy, effective September 15th, 2025."
 msgstr ""
 
-#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:62
+#: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:63
 msgid "We’re updating our Terms of Service, Privacy Policy, and Copyright Policy, effective September 15th, 2025. We're also updating our Community Guidelines, and we want your input! These new guidelines will take effect on October 15th, 2025. Learn more about these changes and how to share your thoughts with us by reading our blog post."
 msgstr ""
 
@@ -13826,7 +13840,7 @@ msgstr ""
 msgid "Welcome back!"
 msgstr ""
 
-#: src/components/NewskieDialog.tsx:141
+#: src/components/NewskieDialog.tsx:143
 msgid "Welcome, friend!"
 msgstr ""
 
@@ -13843,13 +13857,13 @@ msgstr ""
 msgid "what’s up"
 msgstr "what’s up"
 
-#: src/view/com/auth/SplashScreen.web.tsx:98
+#: src/view/com/auth/SplashScreen.web.tsx:108
 #: src/view/com/composer/Composer.tsx:1596
 #: src/view/com/feeds/ComposerPrompt.tsx:192
 msgid "What's up?"
 msgstr ""
 
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:150
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:151
 msgid "When you tap on a check, you’ll see which organizations have granted verification."
 msgstr ""
 
@@ -13857,7 +13871,7 @@ msgstr ""
 msgid "Who can interact with this post?"
 msgstr ""
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:247
+#: src/screens/Messages/components/InviteLinkDialog.tsx:248
 msgid "Who can join this group chat and how"
 msgstr "Who can join this group chat and how"
 
@@ -13866,7 +13880,7 @@ msgstr "Who can join this group chat and how"
 msgid "Who can reply"
 msgstr ""
 
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:131
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:132
 msgid "Who can verify?"
 msgstr ""
 
@@ -13877,11 +13891,11 @@ msgid "Whoops!"
 msgstr ""
 
 #: src/components/interstitials/TrendingVideos.tsx:126
-#: src/screens/Search/modules/ExploreTrendingVideos.tsx:108
+#: src/screens/Search/modules/ExploreTrendingVideos.tsx:114
 msgid "Whoops! Trending videos failed to load."
 msgstr ""
 
-#: src/screens/Takendown.tsx:169
+#: src/screens/Takendown.tsx:170
 msgid "Why are you appealing?"
 msgstr ""
 
@@ -13981,7 +13995,7 @@ msgstr ""
 msgid "Yes, delete my account"
 msgstr ""
 
-#: src/screens/StarterPack/StarterPackScreen.tsx:712
+#: src/screens/StarterPack/StarterPackScreen.tsx:714
 msgid "Yes, delete this starter pack"
 msgstr ""
 
@@ -14001,7 +14015,7 @@ msgstr ""
 msgid "Yesterday"
 msgstr ""
 
-#: src/components/verification/VerifierDialog.tsx:61
+#: src/components/verification/VerifierDialog.tsx:62
 msgid "You are a trusted verifier"
 msgstr ""
 
@@ -14022,7 +14036,8 @@ msgstr "You are blocking the chat owner"
 msgid "You are blocking this person"
 msgstr "You are blocking this person"
 
-#: src/components/forms/HostingProvider.tsx:46
+#: src/components/forms/HostingProvider.tsx:49
+#: src/components/forms/HostingProvider.tsx:65
 msgid "You are creating an account on"
 msgstr ""
 
@@ -14060,7 +14075,7 @@ msgstr ""
 msgid "You are now live!"
 msgstr ""
 
-#: src/components/verification/VerificationsDialog.tsx:66
+#: src/components/verification/VerificationsDialog.tsx:67
 msgid "You are verified"
 msgstr ""
 
@@ -14299,13 +14314,15 @@ msgstr ""
 msgid "You initiated this flow already, {0} ago. It may take up to 5 minutes for emails to reach your inbox. Please consider waiting a few minutes before trying again."
 msgstr ""
 
-#: src/components/NewskieDialog.tsx:107
-msgid "You joined Bluesky {timeAgoString} ago"
-msgstr ""
+#. placeholder {0}: brand.name
+#: src/components/NewskieDialog.tsx:109
+msgid "You joined {0} {timeAgoString} ago"
+msgstr "You joined {0} {timeAgoString} ago"
 
-#: src/components/NewskieDialog.tsx:104
-msgid "You joined Bluesky using a starter pack {timeAgoString} ago"
-msgstr ""
+#. placeholder {0}: brand.name
+#: src/components/NewskieDialog.tsx:106
+msgid "You joined {0} using a starter pack {timeAgoString} ago"
+msgstr "You joined {0} using a starter pack {timeAgoString} ago"
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:84
 msgid "You may appeal non-self labels if you feel they were placed in error."
@@ -14327,7 +14344,7 @@ msgstr ""
 msgid "You must be a chat owner to remove a member."
 msgstr "You must be a chat owner to remove a member."
 
-#: src/components/dialogs/BirthDateSettings.tsx:177
+#: src/components/dialogs/BirthDateSettings.tsx:178
 msgid "You must be at least 13 years old to use Bluesky. Read our <0>Terms of Service</0> for more information."
 msgstr ""
 
@@ -14371,8 +14388,8 @@ msgstr ""
 msgid "You reacted {0} to {target}"
 msgstr "You reacted {0} to {target}"
 
-#: src/components/dialogs/BirthDateSettings.tsx:92
-#: src/components/dialogs/BirthDateSettings.tsx:102
+#: src/components/dialogs/BirthDateSettings.tsx:93
+#: src/components/dialogs/BirthDateSettings.tsx:103
 msgid "You recently changed your birthdate"
 msgstr ""
 
@@ -14394,7 +14411,7 @@ msgid "You requested to join"
 msgstr "You requested to join"
 
 #: src/screens/Settings/Settings.tsx:297
-#: src/view/shell/desktop/LeftNav.tsx:225
+#: src/view/shell/desktop/LeftNav.tsx:227
 msgid "You will be signed out of all your accounts."
 msgstr ""
 
@@ -14433,11 +14450,11 @@ msgid "You'll follow the suggested users once you finish creating your account!"
 msgstr ""
 
 #. placeholder {0}: listItemsCount - 8
-#: src/screens/StarterPack/StarterPackLandingScreen.tsx:243
+#: src/screens/StarterPack/StarterPackLandingScreen.tsx:245
 msgid "You'll follow these people and {0} others"
 msgstr ""
 
-#: src/screens/StarterPack/StarterPackLandingScreen.tsx:241
+#: src/screens/StarterPack/StarterPackLandingScreen.tsx:243
 msgid "You'll follow these people right away"
 msgstr ""
 
@@ -14450,7 +14467,7 @@ msgstr ""
 msgid "You'll start receiving notifications for {0}!"
 msgstr ""
 
-#: src/screens/StarterPack/StarterPackLandingScreen.tsx:281
+#: src/screens/StarterPack/StarterPackLandingScreen.tsx:283
 msgid "You'll stay updated with these feeds"
 msgstr ""
 
@@ -14528,7 +14545,7 @@ msgstr ""
 msgid "Your account has been deleted, see ya! ✌️"
 msgstr ""
 
-#: src/screens/Takendown.tsx:142
+#: src/screens/Takendown.tsx:143
 msgid "Your account has been suspended"
 msgstr ""
 
@@ -14548,15 +14565,15 @@ msgstr "Your account must be at least 7 days old to create a new group chat."
 msgid "Your account repository, containing all public data records, can be downloaded as a \"CAR\" file. This file does not include media embeds, such as images, or your private data, which must be fetched separately."
 msgstr ""
 
-#: src/screens/Takendown.tsx:210
+#: src/screens/Takendown.tsx:211
 msgid "Your account was found to be in violation of the <0>Bluesky Social Terms of Service</0>. You have been sent an email outlining the specific violation and suspension period, if applicable. You can appeal this decision if you believe it was made in error."
 msgstr ""
 
-#: src/screens/Takendown.tsx:150
+#: src/screens/Takendown.tsx:151
 msgid "Your appeal has been submitted. If your appeal succeeds, you will receive an email."
 msgstr ""
 
-#: src/screens/Signup/StepInfo/index.tsx:284
+#: src/screens/Signup/StepInfo/index.tsx:287
 msgid "Your birth date"
 msgstr ""
 
@@ -14585,7 +14602,7 @@ msgstr ""
 msgid "Your current handle <0>{0}</0> will automatically remain reserved for you. You can switch back to it at any time from this account."
 msgstr ""
 
-#: src/screens/Moderation/index.tsx:231
+#: src/screens/Moderation/index.tsx:234
 msgid "Your declared age is under 18. Some settings below may be disabled. If this was a mistake, you may edit your birthdate in your <0>account settings</0>."
 msgstr ""
 
@@ -14597,8 +14614,8 @@ msgstr ""
 
 #: src/screens/Login/ForgotPasswordForm.tsx:53
 #: src/screens/Settings/components/ChangePasswordDialog.tsx:82
-#: src/screens/Signup/state.ts:278
-#: src/screens/Signup/StepInfo/index.tsx:130
+#: src/screens/Signup/state.ts:287
+#: src/screens/Signup/StepInfo/index.tsx:132
 msgid "Your email appears to be invalid."
 msgstr ""
 
@@ -14623,6 +14640,10 @@ msgstr ""
 msgid "Your full handle will be <0>@{0}</0>"
 msgstr ""
 
+#: src/screens/Signup/StepHandle/index.tsx:180
+msgid "Your full name"
+msgstr "Your full name"
+
 #: src/Navigation.tsx:457
 #: src/screens/Search/modules/ExploreInterestsCard.tsx:68
 #: src/screens/Settings/ContentAndMediaSettings.tsx:94
@@ -14640,7 +14661,7 @@ msgstr ""
 msgid "Your interests help us find what you like!"
 msgstr ""
 
-#: src/screens/Signup/StepInfo/index.tsx:353
+#: src/screens/Signup/StepInfo/index.tsx:356
 msgid "Your location has been updated."
 msgstr ""
 
@@ -14648,7 +14669,11 @@ msgstr ""
 msgid "Your muted words"
 msgstr ""
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:211
+#: src/screens/Signup/index.tsx:193
+msgid "Your name and username"
+msgstr "Your name and username"
+
+#: src/screens/Messages/components/InviteLinkDialog.tsx:212
 msgid "Your name, avatar, the name of the group chat, and the number of members will be visible to everyone."
 msgstr "Your name, avatar, the name of the group chat, and the number of members will be visible to everyone."
 
@@ -14656,7 +14681,7 @@ msgstr "Your name, avatar, the name of the group chat, and the number of members
 msgid "Your password has been changed successfully! Please use your new password when you sign in to Bluesky from now on."
 msgstr ""
 
-#: src/screens/Signup/StepInfo/index.tsx:157
+#: src/screens/Signup/StepInfo/index.tsx:159
 msgid "Your password must be at least 8 characters long."
 msgstr ""
 
@@ -14677,7 +14702,7 @@ msgstr ""
 msgid "Your profile picture"
 msgstr ""
 
-#: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:26
+#: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:28
 msgid "Your profile picture surrounded by concentric circles of other users' profile pictures"
 msgstr ""
 
@@ -14702,6 +14727,6 @@ msgstr ""
 msgid "Your thread has empty posts that will be skipped. The remaining posts will be published as a thread."
 msgstr "Your thread has empty posts that will be skipped. The remaining posts will be published as a thread."
 
-#: src/components/verification/VerificationsDialog.tsx:67
+#: src/components/verification/VerificationsDialog.tsx:68
 msgid "Your verifications"
 msgstr ""
